@@ -47,8 +47,6 @@ See one of:
       * [uniforms](NativeComponents/uniforms) - Creates a [THREE.Uniforms]()
       * [uniform](NativeComponents/uniform) - Creates a [THREE.Uniform]()
     * TODO:
-      * LineBasicMaterial
-      * LineDashedMaterial
       * Material
       * MeshFaceMaterial
       * RawShaderMaterial

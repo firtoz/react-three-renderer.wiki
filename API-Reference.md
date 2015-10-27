@@ -131,5 +131,5 @@ See one of:
       * VertexNormalsHelper
       * WireframeHelper
 * Advanced:
-  * [react3](NativeComponents/react3) - Similar to a DOM document
+  * [react3](NativeComponents/react3) - Similar to a DOM document, takes care of renderer settings and other setup
   * [module](NativeComponents/module) - [Modules](Modules) - Really cool stuff

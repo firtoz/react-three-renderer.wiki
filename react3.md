@@ -2,7 +2,7 @@
 
 # react3
 
-Handles renderer and canvas configuration.
+See [React3](Entry-Point). Handles renderer and canvas configuration.
 
 ## Attributes
 ### context

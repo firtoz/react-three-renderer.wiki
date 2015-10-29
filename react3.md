@@ -6,7 +6,7 @@ See [React3](Entry-Point). Handles renderer and canvas configuration.
 
 ## Attributes
 ### context
-``` string ``` *``` required ```*
+``` one of [2d, 3d] ``` *``` required ```*
 
 ### canvas
 ``` HTMLCanvasElement ``` *``` required ```*

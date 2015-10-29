@@ -21,4 +21,4 @@ Creates a [THREE.Shape](http://threejs.org/docs/#Reference/Extras.Core/Shape)
   * [[splineThru]]: Calls [THREE.Path#splineThru](http://threejs.org/docs/#Reference/Extras.Core/Path.splineThru) on the parent shape
   * [[hole]]: Adds a hole into a parent shape, see [THREE.Shape#holes](http://threejs.org/docs/#Reference/Extras.Core/Shape.holes)
 
-This component can be added into <[[resources]]/>! See [[Resource Types]] for more information.
+This component can be added into &lt;[[resources]]/&gt;! See [[Resource Types]] for more information.

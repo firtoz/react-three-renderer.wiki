@@ -32,4 +32,4 @@ Creates a [THREE.RingGeometry](http://threejs.org/docs/#Reference/Extras.Geometr
 ### resourceId
 ``` string ```
 
-This component can be added into <[[resources]]/>! See [[Resource Types]] for more information.
+This component can be added into &lt;[[resources]]/&gt;! See [[Resource Types]] for more information.

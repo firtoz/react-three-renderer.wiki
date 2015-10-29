@@ -38,4 +38,4 @@ Creates a [THREE.MeshLambertMaterial](http://threejs.org/docs/#Reference/Materia
 ### resourceId
 ``` string ```
 
-This component can be added into <[[resources]]/>! See [[Resource Types]] for more information.
+This component can be added into &lt;[[resources]]/&gt;! See [[Resource Types]] for more information.

@@ -41,4 +41,4 @@ Creates a [THREE.PointsMaterial](http://threejs.org/docs/#Reference/Materials/Po
 ### resourceId
 ``` string ```
 
-This component can be added into <[[resources]]/>! See [[Resource Types]] for more information.
+This component can be added into &lt;[[resources]]/&gt;! See [[Resource Types]] for more information.

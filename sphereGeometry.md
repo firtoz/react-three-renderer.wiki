@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ [[Geometries]] ▸ **sphereGeometry**
+> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Geometries]] ▸ **sphereGeometry**
 
 # sphereGeometry
 

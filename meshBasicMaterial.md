@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ [[Materials]] ▸ **meshBasicMaterial**
+> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Materials]] ▸ **meshBasicMaterial**
 
 # meshBasicMaterial
 

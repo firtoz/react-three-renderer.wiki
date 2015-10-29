@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ [[Objects]] ▸ [[Lights]] ▸ **ambientLight**
+> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Objects]] ▸ [[Lights]] ▸ **ambientLight**
 
 # ambientLight
 

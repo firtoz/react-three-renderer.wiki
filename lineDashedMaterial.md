@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ [[Materials]] ▸ **lineDashedMaterial**
+> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Materials]] ▸ **lineDashedMaterial**
 
 # lineDashedMaterial
 

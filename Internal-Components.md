@@ -1,6 +1,6 @@
- > [Wiki](Home) ▸ **Native Components**
+ > [Wiki](Home) ▸ **Internal Components**
 
-# Native Components
+# Internal Components
 
 These components can be used without needing to require any modules, e.g.
 

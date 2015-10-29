@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ [[Geometries]] ▸ **icosahedronGeometry**
+> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Geometries]] ▸ **icosahedronGeometry**
 
 # icosahedronGeometry
 

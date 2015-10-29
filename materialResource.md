@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ [[Resource Types]] ▸ **materialResource**
+> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Resource Types]] ▸ **materialResource**
 
 # materialResource
 

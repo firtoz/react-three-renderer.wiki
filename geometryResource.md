@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ [[Resource Types]] ▸ **geometryResource**
+> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Resource Types]] ▸ **geometryResource**
 
 # geometryResource
 

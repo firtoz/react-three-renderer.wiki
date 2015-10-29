@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ [[Geometries]] ▸ **circleBufferGeometry**
+> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Geometries]] ▸ **circleBufferGeometry**
 
 # circleBufferGeometry
 

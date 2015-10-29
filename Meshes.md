@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ [[Objects]] ▸ **Meshes**
+> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Objects]] ▸ **Meshes**
 
 ## Components
 * [[mesh]]: Creates a [THREE.Mesh](http://threejs.org/docs/#Reference/Objects/Mesh)

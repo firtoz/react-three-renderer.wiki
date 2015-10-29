@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ [[Materials]] ▸ **pointsMaterial**
+> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Materials]] ▸ **pointsMaterial**
 
 # pointsMaterial
 

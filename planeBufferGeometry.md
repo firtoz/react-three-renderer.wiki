@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ [[Geometries]] ▸ **planeBufferGeometry**
+> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Geometries]] ▸ **planeBufferGeometry**
 
 # planeBufferGeometry
 

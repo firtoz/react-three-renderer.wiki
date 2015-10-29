@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ [[Advanced]] ▸ **module**
+> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Advanced]] ▸ **module**
 
 # module
 

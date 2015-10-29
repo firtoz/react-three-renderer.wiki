@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ [[Materials]] ▸ **meshLambertMaterial**
+> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Materials]] ▸ **meshLambertMaterial**
 
 # meshLambertMaterial
 

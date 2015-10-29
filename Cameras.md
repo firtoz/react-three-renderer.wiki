@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ [[Objects]] ▸ **Cameras**
+> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Objects]] ▸ **Cameras**
 
 ## Components
 * [[orthographicCamera]]: Creates a [THREE.OrthographicCamera](http://threejs.org/docs/#Reference/Cameras/OrthographicCamera)

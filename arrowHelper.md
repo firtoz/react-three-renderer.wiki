@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ [[Objects]] ▸ [[Helpers]] ▸ **arrowHelper**
+> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Objects]] ▸ [[Helpers]] ▸ **arrowHelper**
 
 # arrowHelper
 

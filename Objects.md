@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **Objects**
+> [Wiki](Home) ▸ [[Internal Components]] ▸ **Objects**
 
 Entities that can be added into a [[scene]]
 

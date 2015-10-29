@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ [[Geometries]] ▸ **torusGeometry**
+> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Geometries]] ▸ **torusGeometry**
 
 # torusGeometry
 

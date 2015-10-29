@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ [[Resource Types]] ▸ **shapeResource**
+> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Resource Types]] ▸ **shapeResource**
 
 # shapeResource
 

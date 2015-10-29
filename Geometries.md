@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **Geometries**
+> [Wiki](Home) ▸ [[Internal Components]] ▸ **Geometries**
 
 ## Components
 * [[geometry]]: Creates a [THREE.Geometry](http://threejs.org/docs/#Reference/Extras.Geometries/Geometry)

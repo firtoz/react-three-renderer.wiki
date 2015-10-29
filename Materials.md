@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **Materials**
+> [Wiki](Home) ▸ [[Internal Components]] ▸ **Materials**
 
 ## Components
 * [[meshBasicMaterial]]: Creates a [THREE.MeshBasicMaterial](http://threejs.org/docs/#Reference/Materials/MeshBasicMaterial)

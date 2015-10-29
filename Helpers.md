@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ [[Objects]] ▸ **Helpers**
+> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Objects]] ▸ **Helpers**
 
 ## Components
 * [[cameraHelper]]: Creates a [THREE.CameraHelper](http://threejs.org/docs/#Reference/Extras.Helpers/CameraHelper)

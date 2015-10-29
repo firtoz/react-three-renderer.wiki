@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ [[Advanced]] ▸ **react3**
+> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Advanced]] ▸ **react3**
 
 # react3
 

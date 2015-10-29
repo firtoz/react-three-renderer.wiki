@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ [[Objects]] ▸ **Lights**
+> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Objects]] ▸ **Lights**
 
 ## Components
 * [[ambientLight]]: Creates a [THREE.AmbientLight]()

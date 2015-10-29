@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ [[Shapes]] ▸ [[shape]] ▸ **lineTo**
+> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Shapes]] ▸ [[shape]] ▸ **lineTo**
 
 # lineTo
 

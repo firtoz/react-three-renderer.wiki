@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ [[Objects]] ▸ [[Meshes]] ▸ **line**
+> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Objects]] ▸ [[Meshes]] ▸ **line**
 
 # line
 

@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **Shapes**
+> [Wiki](Home) ▸ [[Internal Components]] ▸ **Shapes**
 
 ## Components
 * [[shape]]: Creates a [THREE.Shape](http://threejs.org/docs/#Reference/Extras.Core/Shape)

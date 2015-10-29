@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ [[Objects]] ▸ [[Lights]] ▸ **pointLight**
+> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Objects]] ▸ [[Lights]] ▸ **pointLight**
 
 # pointLight
 

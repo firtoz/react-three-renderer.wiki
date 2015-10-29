@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ [[Materials]] ▸ [[shaderMaterial]] ▸ **uniform**
+> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Materials]] ▸ [[shaderMaterial]] ▸ **uniform**
 
 # uniform
 

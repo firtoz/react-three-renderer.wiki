@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ [[Shapes]] ▸ [[shape]] ▸ **bezierCurveTo**
+> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Shapes]] ▸ [[shape]] ▸ **bezierCurveTo**
 
 # bezierCurveTo
 

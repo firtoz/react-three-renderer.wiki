@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **Resource Types**
+> [Wiki](Home) ▸ [[Internal Components]] ▸ **Resource Types**
 
 Allows you to reuse entities, these help save a lot of memory
 

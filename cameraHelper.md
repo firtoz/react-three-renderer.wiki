@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ [[Objects]] ▸ [[Helpers]] ▸ **cameraHelper**
+> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Objects]] ▸ [[Helpers]] ▸ **cameraHelper**
 
 # cameraHelper
 

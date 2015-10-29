@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ [[Objects]] ▸ [[Meshes]] ▸ **points**
+> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Objects]] ▸ [[Meshes]] ▸ **points**
 
 # points
 

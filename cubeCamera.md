@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ [[Objects]] ▸ [[Cameras]] ▸ **cubeCamera**
+> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Objects]] ▸ [[Cameras]] ▸ **cubeCamera**
 
 # cubeCamera
 

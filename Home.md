@@ -5,4 +5,4 @@
 ## Resources
 * [[Usage]]
 * [React3](Entry-Point) = ` require('react-three-renderer') `
-* [[Native Components]]
+* [[Internal Components]]

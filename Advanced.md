@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **Advanced**
+> [Wiki](Home) ▸ [[Internal Components]] ▸ **Advanced**
 
 If you feel like having custom experiences, this one is for you
 

@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **Textures**
+> [Wiki](Home) ▸ [[Internal Components]] ▸ **Textures**
 
 ## Components
 * [[texture]]: Creates a [THREE.Texture](http://threejs.org/docs/#Reference/Textures/Texture)

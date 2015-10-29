@@ -40,3 +40,5 @@ Creates a [THREE.AxisHelper](http://threejs.org/docs/#Reference/Extras.Helpers/A
 
 ### size
 ``` number ```
+
+> [View Source](../blob/master/src/descriptors/Object/Helper/AxisHelperDescriptor.js)

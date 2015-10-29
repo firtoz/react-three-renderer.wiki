@@ -28,3 +28,5 @@ Calls [THREE.Path#absEllipse](http://threejs.org/docs/#Reference/Extras.Core/Pat
 
 ### rotation
 ``` number ```
+
+> [View Source](../blob/master/src/descriptors/Geometry/Shapes/AbsEllipseDescriptor.js)

@@ -22,3 +22,5 @@ Creates a [THREE.Shape](http://threejs.org/docs/#Reference/Extras.Core/Shape)
   * [[hole]]: Adds a hole into a parent shape, see [THREE.Shape#holes](http://threejs.org/docs/#Reference/Extras.Core/Shape.holes)
 
 This component can be added into [&lt;resources/&gt;](resources)! See [[Resource Types]] for more information.
+
+> [View Source](../blob/master/src/descriptors/Geometry/Shapes/ShapeDescriptor.js)

@@ -37,3 +37,5 @@ Creates a [THREE.Object3D](http://threejs.org/docs/#Reference/Core/Object3D)
 
 ### name
 ``` string ```
+
+> [View Source](../blob/master/src/descriptors/Object/Object3DDescriptor.js)

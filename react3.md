@@ -55,3 +55,5 @@ See [React3](Entry-Point). Handles renderer and canvas configuration.
 
 ### antialias
 ``` one of types [bool, number] ```
+
+> [View Source](../blob/master/src/descriptors/React3Descriptor.js)

@@ -37,3 +37,5 @@ Creates a [THREE.Points](http://threejs.org/docs/#Reference/Objects/Points)
 
 ### name
 ``` string ```
+
+> [View Source](../blob/master/src/descriptors/Object/PointsDescriptor.js)

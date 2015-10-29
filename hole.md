@@ -8,3 +8,5 @@ It creates a path and accepts path actions e.g. [[moveTo]], [[lineTo]].
 ## Attributes
 ### points
 ``` array of THREE.Vector2 ```
+
+> [View Source](../blob/master/src/descriptors/Geometry/Shapes/HoleDescriptor.js)

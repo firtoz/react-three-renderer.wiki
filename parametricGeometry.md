@@ -24,3 +24,5 @@ Creates a [THREE.ParametricGeometry](http://threejs.org/docs/#Reference/Extras.G
 ``` string ```
 
 This component can be added into [&lt;resources/&gt;](resources)! See [[Resource Types]] for more information.
+
+> [View Source](../blob/master/src/descriptors/Geometry/ParametricGeometryDescriptor.js)

@@ -7,3 +7,5 @@ Reference to a material resource
 ## Attributes
 ### resourceId
 ``` string ``` *``` required ```*
+
+> [View Source](../blob/master/src/descriptors/Resource/MaterialResourceDescriptor.js)

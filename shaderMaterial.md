@@ -43,3 +43,5 @@ Creates a [THREE.ShaderMaterial](http://threejs.org/docs/#Reference/Materials/Sh
   * [[uniform]]: A single uniform value for a shader material
 
 This component can be added into [&lt;resources/&gt;](resources)! See [[Resource Types]] for more information.
+
+> [View Source](../blob/master/src/descriptors/Material/ShaderMaterialDescriptor.js)

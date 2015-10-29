@@ -22,3 +22,5 @@ Calls [THREE.Path#bezierCurveTo](http://threejs.org/docs/#Reference/Extras.Core/
 
 ### aY
 ``` number ``` *``` required ```*
+
+> [View Source](../blob/master/src/descriptors/Geometry/Shapes/BezierCurveToDescriptor.js)

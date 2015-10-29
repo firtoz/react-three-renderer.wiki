@@ -27,3 +27,5 @@ Creates a [THREE.CircleBufferGeometry](http://threejs.org/docs/#Reference/Extras
 ``` string ```
 
 This component can be added into [&lt;resources/&gt;](resources)! See [[Resource Types]] for more information.
+
+> [View Source](../blob/master/src/descriptors/Geometry/CircleBufferGeometryDescriptor.js)

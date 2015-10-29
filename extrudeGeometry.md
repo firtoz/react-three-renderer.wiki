@@ -52,3 +52,5 @@ It then wraps this with a [THREE.BufferGeometry](http://threejs.org/docs/#Refere
 ``` string ```
 
 This component can be added into [&lt;resources/&gt;](resources)! See [[Resource Types]] for more information.
+
+> [View Source](../blob/master/src/descriptors/Geometry/ExtrudeGeometryDescriptor.js)

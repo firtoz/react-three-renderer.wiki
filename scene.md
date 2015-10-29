@@ -40,3 +40,5 @@ Creates a [THREE.Scene](http://threejs.org/docs/#Reference/Scenes/Scene)
 
 ### fog
 ``` THREE.Fog ```
+
+> [View Source](../blob/master/src/descriptors/Object/SceneDescriptor.js)

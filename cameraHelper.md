@@ -40,3 +40,5 @@ Creates a [THREE.CameraHelper](http://threejs.org/docs/#Reference/Extras.Helpers
 
 ### castShadow
 ``` bool ```
+
+> [View Source](../blob/master/src/descriptors/Object/Helper/CameraHelperDescriptor.js)

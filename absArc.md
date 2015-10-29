@@ -22,3 +22,5 @@ Calls [THREE.Path#absArc](http://threejs.org/docs/#Reference/Extras.Core/Path.ab
 
 ### clockwise
 ``` bool ``` *``` required ```*
+
+> [View Source](../blob/master/src/descriptors/Geometry/Shapes/AbsArcDescriptor.js)

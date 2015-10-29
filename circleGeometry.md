@@ -27,3 +27,5 @@ Creates a [THREE.CircleGeometry](http://threejs.org/docs/#Reference/Extras.Geome
 ``` string ```
 
 This component can be added into [&lt;resources/&gt;](resources)! See [[Resource Types]] for more information.
+
+> [View Source](../blob/master/src/descriptors/Geometry/CircleGeometryDescriptor.js)

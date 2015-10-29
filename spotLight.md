@@ -79,3 +79,5 @@ Creates a [THREE.PointLight]()
 
 ### color
 ``` one of types [THREE.Color, number, string] ```
+
+> [View Source](../blob/master/src/descriptors/Light/SpotLightDescriptor.js)

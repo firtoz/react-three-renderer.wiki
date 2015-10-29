@@ -5,3 +5,5 @@
 Resource Container
 
 
+
+> [View Source](../blob/master/src/descriptors/Resource/ResourcesDescriptor.js)

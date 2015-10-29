@@ -37,3 +37,5 @@ Creates a [THREE.Mesh](http://threejs.org/docs/#Reference/Objects/Mesh)
 
 ### name
 ``` string ```
+
+> [View Source](../blob/master/src/descriptors/Object/MeshDescriptor.js)

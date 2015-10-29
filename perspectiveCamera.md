@@ -49,3 +49,5 @@ Creates a [THREE.PerspectiveCamera](http://threejs.org/docs/#Reference/Cameras/P
 
 ### far
 ``` number ```
+
+> [View Source](../blob/master/src/descriptors/Object/Camera/PerspectiveCameraDescriptor.js)

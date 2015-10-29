@@ -13,3 +13,5 @@ A single uniform value for a shader material
 
 ### value
 ``` any ```
+
+> [View Source](../blob/master/src/descriptors/Material/UniformDescriptor.js)

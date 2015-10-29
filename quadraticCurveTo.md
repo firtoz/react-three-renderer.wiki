@@ -16,3 +16,5 @@ Calls [THREE.Path#quadraticCurveTo](http://threejs.org/docs/#Reference/Extras.Co
 
 ### y
 ``` number ``` *``` required ```*
+
+> [View Source](../blob/master/src/descriptors/Geometry/Shapes/QuadraticCurveToDescriptor.js)

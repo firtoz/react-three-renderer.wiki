@@ -10,3 +10,5 @@ Calls [THREE.Path#lineTo](http://threejs.org/docs/#Reference/Extras.Core/Path.li
 
 ### y
 ``` number ``` *``` required ```*
+
+> [View Source](../blob/master/src/descriptors/Geometry/Shapes/LineToDescriptor.js)

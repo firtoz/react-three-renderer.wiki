@@ -26,4 +26,4 @@ Creates a [THREE.LatheGeometry](http://threejs.org/docs/#Reference/Extras.Geomet
 ### resourceId
 ``` string ```
 
-This component can be added into &lt;[[resources]]/&gt;! See [[Resource Types]] for more information.
+This component can be added into [&lt;resources/&gt;](resources)! See [[Resource Types]] for more information.

@@ -53,4 +53,4 @@ Creates a [THREE.LineDashedMaterial](http://threejs.org/docs/#Reference/Material
 ### resourceId
 ``` string ```
 
-This component can be added into &lt;[[resources]]/&gt;! See [[Resource Types]] for more information.
+This component can be added into [&lt;resources/&gt;](resources)! See [[Resource Types]] for more information.

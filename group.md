@@ -1,38 +1,39 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **group**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Objects]] ▸ **group**
 
-### group
+# group
+
+Creates a THREE.Group
 
 ## Attributes
-###quaternion
-``` THREE.Quaternion ```
-
-###scale
-``` THREE.Vector3 ```
-
-###lookAt
-``` THREE.Vector3 ```
-
-###frustumCulled
-``` bool ```
-
-###visible
-``` bool ```
-
-###renderOrder
+### renderOrder
 ``` number ```
 
-###castShadow
-``` bool ```
+### quaternion
+``` THREE.Quaternion ```
 
-###receiveShadow
-``` bool ```
-
-###position
+### lookAt
 ``` THREE.Vector3 ```
 
-###rotation
+### frustumCulled
+``` bool ```
+
+### visible
+``` bool ```
+
+### scale
+``` THREE.Vector3 ```
+
+### castShadow
+``` bool ```
+
+### receiveShadow
+``` bool ```
+
+### position
+``` THREE.Vector3 ```
+
+### rotation
 ``` THREE.Euler ```
 
-###name
+### name
 ``` string ```
-

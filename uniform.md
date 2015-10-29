@@ -1,14 +1,15 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **uniform**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Materials]] ▸ [[shaderMaterial]] ▸ **uniform**
 
-### uniform
+# uniform
+
+A single uniform value for a shader material
 
 ## Attributes
-###type
+### type
 ``` string ``` *``` required ```*
 
-###value
+### name
+``` string ``` *``` required ```*
+
+### value
 ``` any ```
-
-###name
-``` string ``` *``` required ```*
-

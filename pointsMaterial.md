@@ -1,41 +1,44 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **pointsMaterial**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Materials]] ▸ **pointsMaterial**
 
-### pointsMaterial
+# pointsMaterial
+
+Creates a [THREE.PointsMaterial](http://threejs.org/docs/#Reference/Materials/PointsMaterial)
 
 ## Attributes
-###slot
-``` string ```
-
-###transparent
-``` bool ```
-
-###alphaTest
-``` number ```
-
-###side
-``` one of [THREE.FrontSide, THREE.BackSide, THREE.DoubleSide] ```
-
-###opacity
-``` number ```
-
-###visible
-``` bool ```
-
-###resourceId
-``` string ```
-
-###color
+### color
 ``` one of types [THREE.Color, number, string] ```
 
-###size
+### slot
+``` string ```
+
+### alphaTest
 ``` number ```
 
-###sizeAttenuation
+### side
+``` one of [THREE.FrontSide, THREE.BackSide, THREE.DoubleSide] ```
+
+### opacity
+``` number ```
+
+### visible
 ``` bool ```
 
-###fog
+### transparent
 ``` bool ```
 
-###vertexColors
+### size
+``` number ```
+
+### sizeAttenuation
+``` bool ```
+
+### fog
+``` bool ```
+
+### vertexColors
 ``` one of [THREE.NoColors, THREE.FaceColors, THREE.VertexColors] ```
 
+### resourceId
+``` string ```
+
+This component can be added into <[[resources]]/>! See [[Resource Types]] for more information.

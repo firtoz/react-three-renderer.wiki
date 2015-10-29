@@ -1,29 +1,30 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **absEllipse**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Shapes]] ▸ [[shape]] ▸ **absEllipse**
 
-### absEllipse
+# absEllipse
+
+Calls [THREE.Path#absEllipse](http://threejs.org/docs/#Reference/Extras.Core/Path.absEllipse) on the parent shape
 
 ## Attributes
-###x
+### x
 ``` number ``` *``` required ```*
 
-###y
+### y
 ``` number ``` *``` required ```*
 
-###xRadius
+### xRadius
 ``` number ``` *``` required ```*
 
-###yRadius
+### yRadius
 ``` number ``` *``` required ```*
 
-###startAngle
+### startAngle
 ``` number ``` *``` required ```*
 
-###endAngle
+### endAngle
 ``` number ``` *``` required ```*
 
-###rotation
-``` number ```
-
-###clockwise
+### clockwise
 ``` bool ``` *``` required ```*
 
+### rotation
+``` number ```

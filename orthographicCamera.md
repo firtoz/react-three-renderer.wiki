@@ -1,56 +1,57 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **orthographicCamera**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Objects]] ▸ [[Cameras]] ▸ **orthographicCamera**
 
-### orthographicCamera
+# orthographicCamera
+
+Creates a [THREE.OrthographicCamera](http://threejs.org/docs/#Reference/Cameras/OrthographicCamera)
 
 ## Attributes
-###quaternion
-``` THREE.Quaternion ```
+### left
+``` number ``` *``` required ```*
 
-###scale
+### right
+``` number ``` *``` required ```*
+
+### top
+``` number ``` *``` required ```*
+
+### bottom
+``` number ``` *``` required ```*
+
+### position
 ``` THREE.Vector3 ```
 
-###lookAt
-``` THREE.Vector3 ```
-
-###frustumCulled
-``` bool ```
-
-###visible
-``` bool ```
-
-###renderOrder
+### renderOrder
 ``` number ```
 
-###castShadow
+### castShadow
 ``` bool ```
 
-###receiveShadow
+### receiveShadow
 ``` bool ```
 
-###position
+### scale
 ``` THREE.Vector3 ```
 
-###rotation
+### rotation
 ``` THREE.Euler ```
 
-###name
+### name
 ``` string ```
 
-###left
-``` number ``` *``` required ```*
+### quaternion
+``` THREE.Quaternion ```
 
-###right
-``` number ``` *``` required ```*
+### lookAt
+``` THREE.Vector3 ```
 
-###top
-``` number ``` *``` required ```*
+### frustumCulled
+``` bool ```
 
-###bottom
-``` number ``` *``` required ```*
+### visible
+``` bool ```
 
-###near
+### near
 ``` number ```
 
-###far
+### far
 ``` number ```
-

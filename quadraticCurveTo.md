@@ -1,17 +1,18 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **quadraticCurveTo**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Shapes]] ▸ [[shape]] ▸ **quadraticCurveTo**
 
-### quadraticCurveTo
+# quadraticCurveTo
+
+Calls [THREE.Path#quadraticCurveTo](http://threejs.org/docs/#Reference/Extras.Core/Path.quadraticCurveTo) on the parent shape
 
 ## Attributes
-###cpX
+### cpX
 ``` number ``` *``` required ```*
 
-###cpY
+### cpY
 ``` number ``` *``` required ```*
 
-###x
+### x
 ``` number ``` *``` required ```*
 
-###y
+### y
 ``` number ``` *``` required ```*
-

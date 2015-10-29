@@ -1,41 +1,42 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **cameraHelper**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Objects]] ▸ [[Helpers]] ▸ **cameraHelper**
 
-### cameraHelper
+# cameraHelper
+
+Creates a [THREE.CameraHelper](http://threejs.org/docs/#Reference/Extras.Helpers/CameraHelper)
 
 ## Attributes
-###quaternion
-``` THREE.Quaternion ```
-
-###scale
-``` THREE.Vector3 ```
-
-###lookAt
-``` THREE.Vector3 ```
-
-###frustumCulled
-``` bool ```
-
-###visible
-``` bool ```
-
-###renderOrder
-``` number ```
-
-###castShadow
-``` bool ```
-
-###receiveShadow
-``` bool ```
-
-###position
-``` THREE.Vector3 ```
-
-###rotation
-``` THREE.Euler ```
-
-###name
-``` string ```
-
-###cameraName
+### cameraName
 ``` string ``` *``` required ```*
 
+### quaternion
+``` THREE.Quaternion ```
+
+### lookAt
+``` THREE.Vector3 ```
+
+### frustumCulled
+``` bool ```
+
+### visible
+``` bool ```
+
+### renderOrder
+``` number ```
+
+### scale
+``` THREE.Vector3 ```
+
+### receiveShadow
+``` bool ```
+
+### position
+``` THREE.Vector3 ```
+
+### rotation
+``` THREE.Euler ```
+
+### name
+``` string ```
+
+### castShadow
+``` bool ```

@@ -1,20 +1,23 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **icosahedronGeometry**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Geometries]] ▸ **icosahedronGeometry**
 
-### icosahedronGeometry
+# icosahedronGeometry
+
+Creates a [THREE.IcosahedronGeometry](http://threejs.org/docs/#Reference/Extras.Geometries/IcosahedronGeometry)
 
 ## Attributes
-###dynamic
+### radius
+``` number ``` *``` required ```*
+
+### detail
+``` number ``` *``` required ```*
+
+### dynamic
 ``` bool ```
 
-###name
+### name
 ``` string ```
 
-###resourceId
+### resourceId
 ``` string ```
 
-###radius
-``` number ``` *``` required ```*
-
-###detail
-``` number ``` *``` required ```*
-
+This component can be added into <[[resources]]/>! See [[Resource Types]] for more information.

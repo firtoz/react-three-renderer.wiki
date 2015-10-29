@@ -1,44 +1,47 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **lineBasicMaterial**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Materials]] ▸ **lineBasicMaterial**
 
-### lineBasicMaterial
+# lineBasicMaterial
+
+Creates a [THREE.LineBasicMaterial](http://threejs.org/docs/#Reference/Materials/LineBasicMaterial)
 
 ## Attributes
-###slot
-``` string ```
-
-###transparent
-``` bool ```
-
-###alphaTest
-``` number ```
-
-###side
-``` one of [THREE.FrontSide, THREE.BackSide, THREE.DoubleSide] ```
-
-###opacity
-``` number ```
-
-###visible
-``` bool ```
-
-###resourceId
-``` string ```
-
-###color
+### color
 ``` one of types [THREE.Color, number, string] ```
 
-###linewidth
+### slot
+``` string ```
+
+### alphaTest
 ``` number ```
 
-###linecap
-``` one of [round] ```
+### side
+``` one of [THREE.FrontSide, THREE.BackSide, THREE.DoubleSide] ```
 
-###linejoin
-``` one of [round] ```
+### opacity
+``` number ```
 
-###vertexColors
-``` one of [THREE.NoColors, THREE.FaceColors, THREE.VertexColors] ```
-
-###fog
+### visible
 ``` bool ```
 
+### transparent
+``` bool ```
+
+### linewidth
+``` number ```
+
+### linecap
+``` one of [round] ```
+
+### linejoin
+``` one of [round] ```
+
+### vertexColors
+``` one of [THREE.NoColors, THREE.FaceColors, THREE.VertexColors] ```
+
+### fog
+``` bool ```
+
+### resourceId
+``` string ```
+
+This component can be added into <[[resources]]/>! See [[Resource Types]] for more information.

@@ -1,80 +1,81 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **spotLight**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Objects]] ▸ [[Lights]] ▸ **spotLight**
 
-### spotLight
+# spotLight
+
+Creates a [THREE.PointLight]()
 
 ## Attributes
-###quaternion
+### shadowBias
+``` number ```
+
+### quaternion
 ``` THREE.Quaternion ```
 
-###scale
+### lookAt
 ``` THREE.Vector3 ```
 
-###lookAt
-``` THREE.Vector3 ```
-
-###frustumCulled
+### frustumCulled
 ``` bool ```
 
-###visible
+### visible
 ``` bool ```
 
-###renderOrder
+### renderOrder
 ``` number ```
 
-###castShadow
+### castShadow
 ``` bool ```
 
-###receiveShadow
+### receiveShadow
 ``` bool ```
 
-###position
+### position
 ``` THREE.Vector3 ```
 
-###rotation
+### rotation
 ``` THREE.Euler ```
 
-###name
+### name
 ``` string ```
 
-###updatesRefreshAllMaterials
+### updatesRefreshAllMaterials
 ``` bool ```
 
-###shadowBias
+### scale
+``` THREE.Vector3 ```
+
+### shadowDarkness
 ``` number ```
 
-###shadowDarkness
+### shadowMapWidth
 ``` number ```
 
-###shadowMapWidth
+### shadowMapHeight
 ``` number ```
 
-###shadowMapHeight
+### shadowCameraNear
 ``` number ```
 
-###shadowCameraNear
+### shadowCameraFar
 ``` number ```
 
-###shadowCameraFar
+### intensity
 ``` number ```
 
-###intensity
+### distance
 ``` number ```
 
-###distance
+### angle
 ``` number ```
 
-###angle
+### exponent
 ``` number ```
 
-###exponent
+### decay
 ``` number ```
 
-###decay
+### shadowCameraFov
 ``` number ```
 
-###shadowCameraFov
-``` number ```
-
-###color
+### color
 ``` one of types [THREE.Color, number, string] ```
-

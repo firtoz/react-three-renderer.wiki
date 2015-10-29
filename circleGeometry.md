@@ -1,26 +1,29 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **circleGeometry**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Geometries]] ▸ **circleGeometry**
 
-### circleGeometry
+# circleGeometry
+
+Creates a [THREE.CircleGeometry](http://threejs.org/docs/#Reference/Extras.Geometries/CircleGeometry)
 
 ## Attributes
-###dynamic
+### dynamic
 ``` bool ```
 
-###name
+### name
 ``` string ```
 
-###resourceId
+### radius
+``` number ```
+
+### segments
+``` number ```
+
+### thetaStart
+``` number ```
+
+### thetaLength
+``` number ```
+
+### resourceId
 ``` string ```
 
-###radius
-``` number ```
-
-###segments
-``` number ```
-
-###thetaStart
-``` number ```
-
-###thetaLength
-``` number ```
-
+This component can be added into <[[resources]]/>! See [[Resource Types]] for more information.

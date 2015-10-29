@@ -1,77 +1,78 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **directionalLight**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Objects]] ▸ [[Lights]] ▸ **directionalLight**
 
-### directionalLight
+# directionalLight
+
+Creates a [THREE.DirectionalLight]()
 
 ## Attributes
-###quaternion
+### shadowBias
+``` number ```
+
+### quaternion
 ``` THREE.Quaternion ```
 
-###scale
+### lookAt
 ``` THREE.Vector3 ```
 
-###lookAt
-``` THREE.Vector3 ```
-
-###frustumCulled
+### frustumCulled
 ``` bool ```
 
-###visible
+### visible
 ``` bool ```
 
-###renderOrder
+### renderOrder
 ``` number ```
 
-###castShadow
+### castShadow
 ``` bool ```
 
-###receiveShadow
+### receiveShadow
 ``` bool ```
 
-###position
+### position
 ``` THREE.Vector3 ```
 
-###rotation
+### rotation
 ``` THREE.Euler ```
 
-###name
+### name
 ``` string ```
 
-###updatesRefreshAllMaterials
+### updatesRefreshAllMaterials
 ``` bool ```
 
-###shadowBias
+### scale
+``` THREE.Vector3 ```
+
+### shadowDarkness
 ``` number ```
 
-###shadowDarkness
+### shadowMapWidth
 ``` number ```
 
-###shadowMapWidth
+### shadowMapHeight
 ``` number ```
 
-###shadowMapHeight
+### shadowCameraNear
 ``` number ```
 
-###shadowCameraNear
+### shadowCameraFar
 ``` number ```
 
-###shadowCameraFar
+### intensity
 ``` number ```
 
-###intensity
+### shadowCameraLeft
 ``` number ```
 
-###shadowCameraLeft
+### shadowCameraBottom
 ``` number ```
 
-###shadowCameraBottom
+### shadowCameraRight
 ``` number ```
 
-###shadowCameraRight
+### shadowCameraTop
 ``` number ```
 
-###shadowCameraTop
-``` number ```
-
-###color
+### color
 ``` one of types [THREE.Color, number, string] ```
-

@@ -1,23 +1,26 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **geometry**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Geometries]] ▸ **geometry**
 
-### geometry
+# geometry
+
+Creates a [THREE.Geometry](http://threejs.org/docs/#Reference/Extras.Geometries/Geometry)
 
 ## Attributes
-###dynamic
-``` bool ```
-
-###name
-``` string ```
-
-###resourceId
-``` string ```
-
-###vertices
+### vertices
 ``` array of THREE.Vector3 ``` *``` required ```*
 
-###colors
+### dynamic
+``` bool ```
+
+### name
+``` string ```
+
+### colors
 ``` array of THREE.Color ```
 
-###faces
+### faces
 ``` array of THREE.Face3 ```
 
+### resourceId
+``` string ```
+
+This component can be added into <[[resources]]/>! See [[Resource Types]] for more information.

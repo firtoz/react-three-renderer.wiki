@@ -1,47 +1,50 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **meshPhongMaterial**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Materials]] ▸ **meshPhongMaterial**
 
-### meshPhongMaterial
+# meshPhongMaterial
+
+Creates a [THREE.MeshPhongMaterial](http://threejs.org/docs/#Reference/Materials/MeshPhongMaterial)
 
 ## Attributes
-###slot
+### specular
+``` one of types [THREE.Color, number, string] ```
+
+### slot
 ``` string ```
 
-###transparent
+### alphaTest
+``` number ```
+
+### side
+``` number ```
+
+### opacity
+``` number ```
+
+### visible
 ``` bool ```
 
-###alphaTest
-``` number ```
+### color
+``` one of types [THREE.Color, number, string] ```
 
-###side
-``` number ```
-
-###opacity
-``` number ```
-
-###visible
+### transparent
 ``` bool ```
 
-###resourceId
+### emissive
+``` one of types [THREE.Color, number, string] ```
+
+### wireframe
+``` bool ```
+
+### wireframeLinewidth
+``` number ```
+
+### shininess
+``` number ```
+
+### metal
+``` bool ```
+
+### resourceId
 ``` string ```
 
-###color
-``` one of types [THREE.Color, number, string] ```
-
-###specular
-``` one of types [THREE.Color, number, string] ```
-
-###emissive
-``` one of types [THREE.Color, number, string] ```
-
-###wireframe
-``` bool ```
-
-###wireframeLinewidth
-``` number ```
-
-###shininess
-``` number ```
-
-###metal
-``` bool ```
-
+This component can be added into <[[resources]]/>! See [[Resource Types]] for more information.

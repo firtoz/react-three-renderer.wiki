@@ -1,50 +1,51 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **perspectiveCamera**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Objects]] ▸ [[Cameras]] ▸ **perspectiveCamera**
 
-### perspectiveCamera
+# perspectiveCamera
+
+Creates a [THREE.PerspectiveCamera](http://threejs.org/docs/#Reference/Cameras/PerspectiveCamera)
 
 ## Attributes
-###quaternion
+### receiveShadow
+``` bool ```
+
+### quaternion
 ``` THREE.Quaternion ```
 
-###scale
+### lookAt
 ``` THREE.Vector3 ```
 
-###lookAt
-``` THREE.Vector3 ```
-
-###frustumCulled
+### frustumCulled
 ``` bool ```
 
-###visible
+### visible
 ``` bool ```
 
-###renderOrder
+### renderOrder
 ``` number ```
 
-###castShadow
+### castShadow
 ``` bool ```
 
-###receiveShadow
-``` bool ```
-
-###position
+### scale
 ``` THREE.Vector3 ```
 
-###rotation
+### position
+``` THREE.Vector3 ```
+
+### rotation
 ``` THREE.Euler ```
 
-###name
+### name
 ``` string ```
 
-###fov
+### fov
 ``` number ```
 
-###aspect
+### aspect
 ``` number ```
 
-###near
+### near
 ``` number ```
 
-###far
+### far
 ``` number ```
-

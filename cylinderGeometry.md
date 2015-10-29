@@ -1,38 +1,41 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **cylinderGeometry**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Geometries]] ▸ **cylinderGeometry**
 
-### cylinderGeometry
+# cylinderGeometry
+
+Creates a [THREE.CylinderGeometry](http://threejs.org/docs/#Reference/Extras.Geometries/CylinderGeometry)
 
 ## Attributes
-###dynamic
+### radialSegments
+``` number ```
+
+### dynamic
 ``` bool ```
 
-###name
+### radiusTop
+``` number ```
+
+### radiusBottom
+``` number ```
+
+### height
+``` number ```
+
+### name
 ``` string ```
 
-###resourceId
+### heightSegments
+``` number ```
+
+### openEnded
+``` number ```
+
+### thetaStart
+``` number ```
+
+### thetaLength
+``` number ```
+
+### resourceId
 ``` string ```
 
-###radiusTop
-``` number ```
-
-###radiusBottom
-``` number ```
-
-###height
-``` number ```
-
-###radialSegments
-``` number ```
-
-###heightSegments
-``` number ```
-
-###openEnded
-``` number ```
-
-###thetaStart
-``` number ```
-
-###thetaLength
-``` number ```
-
+This component can be added into <[[resources]]/>! See [[Resource Types]] for more information.

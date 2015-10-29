@@ -1,71 +1,70 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **pointLight**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Objects]] ▸ [[Lights]] ▸ **pointLight**
 
-### pointLight
+# pointLight
 
 ## Attributes
-###quaternion
+### updatesRefreshAllMaterials
+``` bool ```
+
+### quaternion
 ``` THREE.Quaternion ```
 
-###scale
+### lookAt
 ``` THREE.Vector3 ```
 
-###lookAt
-``` THREE.Vector3 ```
-
-###frustumCulled
+### frustumCulled
 ``` bool ```
 
-###visible
+### visible
 ``` bool ```
 
-###renderOrder
+### renderOrder
 ``` number ```
 
-###castShadow
+### castShadow
 ``` bool ```
 
-###receiveShadow
+### receiveShadow
 ``` bool ```
 
-###position
+### position
 ``` THREE.Vector3 ```
 
-###rotation
+### rotation
 ``` THREE.Euler ```
 
-###name
+### name
 ``` string ```
 
-###updatesRefreshAllMaterials
-``` bool ```
+### scale
+``` THREE.Vector3 ```
 
-###shadowBias
+### shadowBias
 ``` number ```
 
-###shadowDarkness
+### shadowDarkness
 ``` number ```
 
-###shadowMapWidth
+### shadowMapWidth
 ``` number ```
 
-###shadowMapHeight
+### shadowMapHeight
 ``` number ```
 
-###shadowCameraNear
+### shadowCameraNear
 ``` number ```
 
-###shadowCameraFar
+### shadowCameraFar
 ``` number ```
 
-###color
+### color
 ``` one of types [THREE.Color, number, string] ```
 
-###intensity
+### intensity
 ``` number ```
 
-###decay
+### decay
 ``` number ```
 
-###distance
+### distance
 ``` number ```
-

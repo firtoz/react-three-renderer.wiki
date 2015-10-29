@@ -1,32 +1,35 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **meshNormalMaterial**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Materials]] ▸ **meshNormalMaterial**
 
-### meshNormalMaterial
+# meshNormalMaterial
+
+Creates a [THREE.MeshNormalMaterial](http://threejs.org/docs/#Reference/Materials/MeshNormalMaterial)
 
 ## Attributes
-###slot
+### slot
 ``` string ```
 
-###transparent
+### transparent
 ``` bool ```
 
-###alphaTest
+### alphaTest
 ``` number ```
 
-###side
+### side
 ``` one of [THREE.FrontSide, THREE.BackSide, THREE.DoubleSide] ```
 
-###opacity
+### opacity
 ``` number ```
 
-###visible
+### visible
 ``` bool ```
 
-###resourceId
+### wireframe
+``` bool ```
+
+### wireframeLinewidth
+``` number ```
+
+### resourceId
 ``` string ```
 
-###wireframe
-``` bool ```
-
-###wireframeLinewidth
-``` number ```
-
+This component can be added into <[[resources]]/>! See [[Resource Types]] for more information.

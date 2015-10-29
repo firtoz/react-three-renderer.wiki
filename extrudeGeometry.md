@@ -1,50 +1,54 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **extrudeGeometry**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Geometries]] ▸ **extrudeGeometry**
 
-### extrudeGeometry
+# extrudeGeometry
+
+Creates a [THREE.ExtrudeGeometry](http://threejs.org/docs/#Reference/Extras.Geometries/ExtrudeGeometry)
+It then wraps this with a [THREE.BufferGeometry](http://threejs.org/docs/#Reference/Extras.Geometries/BufferGeometry). This is to prevent having to remount the component every time anything changes.
 
 ## Attributes
-###dynamic
+### bevelSegments
+``` any ```
+
+### dynamic
 ``` bool ```
 
-###name
-``` string ```
-
-###resourceId
-``` string ```
-
-###shapes
+### shapes
 ``` array of THREE.Shape ```
 
-###settings
+### settings
 ``` any ```
 
-###amount
+### amount
 ``` any ```
 
-###bevelThickness
+### bevelThickness
 ``` any ```
 
-###bevelSize
+### bevelSize
 ``` any ```
 
-###bevelSegments
+### name
+``` string ```
+
+### bevelEnabled
 ``` any ```
 
-###bevelEnabled
+### curveSegments
 ``` any ```
 
-###curveSegments
+### steps
 ``` any ```
 
-###steps
+### extrudePath
 ``` any ```
 
-###extrudePath
+### UVGenerator
 ``` any ```
 
-###UVGenerator
+### frames
 ``` any ```
 
-###frames
-``` any ```
+### resourceId
+``` string ```
 
+This component can be added into <[[resources]]/>! See [[Resource Types]] for more information.

@@ -1,56 +1,57 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **arrowHelper**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Objects]] ▸ [[Helpers]] ▸ **arrowHelper**
 
-### arrowHelper
+# arrowHelper
+
+Creates a [THREE.ArrowHelper](http://threejs.org/docs/#Reference/Extras.Helpers/ArrowHelper)
 
 ## Attributes
-###quaternion
+### position
+``` THREE.Vector3 ```
+
+### quaternion
 ``` THREE.Quaternion ```
 
-###scale
+### lookAt
 ``` THREE.Vector3 ```
 
-###lookAt
-``` THREE.Vector3 ```
-
-###frustumCulled
+### frustumCulled
 ``` bool ```
 
-###visible
+### visible
 ``` bool ```
 
-###renderOrder
+### renderOrder
 ``` number ```
 
-###castShadow
+### castShadow
 ``` bool ```
 
-###receiveShadow
+### receiveShadow
 ``` bool ```
 
-###position
+### scale
 ``` THREE.Vector3 ```
 
-###rotation
+### rotation
 ``` THREE.Euler ```
 
-###name
+### name
 ``` string ```
 
-###dir
+### dir
 ``` THREE.Vector3 ```
 
-###origin
+### origin
 ``` THREE.Vector3 ```
 
-###length
+### length
 ``` number ```
 
-###color
+### color
 ``` number ```
 
-###headLength
+### headLength
 ``` number ```
 
-###headWidth
+### headWidth
 ``` number ```
-

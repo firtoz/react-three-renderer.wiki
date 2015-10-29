@@ -1,53 +1,56 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **lineDashedMaterial**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Materials]] ▸ **lineDashedMaterial**
 
-### lineDashedMaterial
+# lineDashedMaterial
+
+Creates a [THREE.LineDashedMaterial](http://threejs.org/docs/#Reference/Materials/LineDashedMaterial)
 
 ## Attributes
-###slot
-``` string ```
-
-###transparent
-``` bool ```
-
-###alphaTest
+### scale
 ``` number ```
 
-###side
+### slot
+``` string ```
+
+### alphaTest
+``` number ```
+
+### side
 ``` one of [THREE.FrontSide, THREE.BackSide, THREE.DoubleSide] ```
 
-###opacity
+### opacity
 ``` number ```
 
-###visible
+### visible
 ``` bool ```
 
-###resourceId
-``` string ```
-
-###color
+### color
 ``` one of types [THREE.Color, number, string] ```
 
-###linewidth
+### linewidth
 ``` number ```
 
-###scale
-``` number ```
-
-###gapSize
-``` number ```
-
-###dashSize
-``` number ```
-
-###linecap
-``` one of [round] ```
-
-###linejoin
-``` one of [round] ```
-
-###vertexColors
-``` one of [THREE.NoColors, THREE.FaceColors, THREE.VertexColors] ```
-
-###fog
+### transparent
 ``` bool ```
 
+### gapSize
+``` number ```
+
+### dashSize
+``` number ```
+
+### linecap
+``` one of [round] ```
+
+### linejoin
+``` one of [round] ```
+
+### vertexColors
+``` one of [THREE.NoColors, THREE.FaceColors, THREE.VertexColors] ```
+
+### fog
+``` bool ```
+
+### resourceId
+``` string ```
+
+This component can be added into <[[resources]]/>! See [[Resource Types]] for more information.

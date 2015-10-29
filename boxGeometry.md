@@ -1,32 +1,35 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **boxGeometry**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Geometries]] ▸ **boxGeometry**
 
-### boxGeometry
+# boxGeometry
+
+Creates a [THREE.BoxGeometry](http://threejs.org/docs/#Reference/Extras.Geometries/BoxGeometry)
 
 ## Attributes
-###dynamic
+### width
+``` number ``` *``` required ```*
+
+### height
+``` number ``` *``` required ```*
+
+### depth
+``` number ``` *``` required ```*
+
+### dynamic
 ``` bool ```
 
-###name
+### name
 ``` string ```
 
-###resourceId
+### widthSegments
+``` number ```
+
+### heightSegments
+``` number ```
+
+### depthSegments
+``` number ```
+
+### resourceId
 ``` string ```
 
-###width
-``` number ``` *``` required ```*
-
-###height
-``` number ``` *``` required ```*
-
-###depth
-``` number ``` *``` required ```*
-
-###widthSegments
-``` number ```
-
-###heightSegments
-``` number ```
-
-###depthSegments
-``` number ```
-
+This component can be added into <[[resources]]/>! See [[Resource Types]] for more information.

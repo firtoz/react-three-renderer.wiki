@@ -1,26 +1,29 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **planeBufferGeometry**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Geometries]] ▸ **planeBufferGeometry**
 
-### planeBufferGeometry
+# planeBufferGeometry
+
+Creates a [THREE.PlaneBufferGeometry](http://threejs.org/docs/#Reference/Extras.Geometries/PlaneBufferGeometry)
 
 ## Attributes
-###dynamic
+### width
+``` number ``` *``` required ```*
+
+### height
+``` number ``` *``` required ```*
+
+### dynamic
 ``` bool ```
 
-###name
+### name
 ``` string ```
 
-###resourceId
+### widthSegments
+``` number ```
+
+### heightSegments
+``` number ```
+
+### resourceId
 ``` string ```
 
-###width
-``` number ``` *``` required ```*
-
-###height
-``` number ``` *``` required ```*
-
-###widthSegments
-``` number ```
-
-###heightSegments
-``` number ```
-
+This component can be added into <[[resources]]/>! See [[Resource Types]] for more information.

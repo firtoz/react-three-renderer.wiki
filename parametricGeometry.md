@@ -1,23 +1,26 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **parametricGeometry**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Geometries]] ▸ **parametricGeometry**
 
-### parametricGeometry
+# parametricGeometry
+
+Creates a [THREE.ParametricGeometry](http://threejs.org/docs/#Reference/Extras.Geometries/ParametricGeometry)
 
 ## Attributes
-###dynamic
-``` bool ```
-
-###name
-``` string ```
-
-###resourceId
-``` string ```
-
-###slices
+### slices
 ``` number ``` *``` required ```*
 
-###stacks
+### stacks
 ``` number ``` *``` required ```*
 
-###parametricFunction
+### parametricFunction
 ``` function ``` *``` required ```*
 
+### dynamic
+``` bool ```
+
+### name
+``` string ```
+
+### resourceId
+``` string ```
+
+This component can be added into <[[resources]]/>! See [[Resource Types]] for more information.

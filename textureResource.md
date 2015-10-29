@@ -1,8 +1,9 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **textureResource**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Resource Types]] ▸ **textureResource**
 
-### textureResource
+# textureResource
+
+Reference to a texture resource
 
 ## Attributes
-###resourceId
+### resourceId
 ``` string ``` *``` required ```*
-

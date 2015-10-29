@@ -1,32 +1,35 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **meshDepthMaterial**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Materials]] ▸ **meshDepthMaterial**
 
-### meshDepthMaterial
+# meshDepthMaterial
+
+Creates a [THREE.MeshDepthMaterial](http://threejs.org/docs/#Reference/Materials/MeshDepthMaterial)
 
 ## Attributes
-###slot
+### slot
 ``` string ```
 
-###transparent
+### transparent
 ``` bool ```
 
-###alphaTest
+### alphaTest
 ``` number ```
 
-###side
+### side
 ``` one of [THREE.FrontSide, THREE.BackSide, THREE.DoubleSide] ```
 
-###opacity
+### opacity
 ``` number ```
 
-###visible
+### visible
 ``` bool ```
 
-###resourceId
+### wireframe
+``` bool ```
+
+### wireframeLinewidth
+``` number ```
+
+### resourceId
 ``` string ```
 
-###wireframe
-``` bool ```
-
-###wireframeLinewidth
-``` number ```
-
+This component can be added into <[[resources]]/>! See [[Resource Types]] for more information.

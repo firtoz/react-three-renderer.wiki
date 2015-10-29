@@ -1,35 +1,38 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **torusKnotGeometry**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Geometries]] ▸ **torusKnotGeometry**
 
-### torusKnotGeometry
+# torusKnotGeometry
+
+Creates a [THREE.TorusKnotGeometry](http://threejs.org/docs/#Reference/Extras.Geometries/TorusKnotGeometry)
 
 ## Attributes
-###dynamic
+### dynamic
 ``` bool ```
 
-###name
+### name
 ``` string ```
 
-###resourceId
+### radius
+``` number ```
+
+### tube
+``` number ```
+
+### radialSegments
+``` number ```
+
+### tubularSegments
+``` number ```
+
+### p
+``` number ```
+
+### q
+``` number ```
+
+### heightScale
+``` number ```
+
+### resourceId
 ``` string ```
 
-###radius
-``` number ```
-
-###tube
-``` number ```
-
-###radialSegments
-``` number ```
-
-###tubularSegments
-``` number ```
-
-###p
-``` number ```
-
-###q
-``` number ```
-
-###heightScale
-``` number ```
-
+This component can be added into <[[resources]]/>! See [[Resource Types]] for more information.

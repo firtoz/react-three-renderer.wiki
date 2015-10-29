@@ -1,38 +1,39 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **mesh**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Objects]] ▸ [[Meshes]] ▸ **mesh**
 
-### mesh
+# mesh
+
+Creates a [THREE.Mesh](http://threejs.org/docs/#Reference/Objects/Mesh)
 
 ## Attributes
-###quaternion
-``` THREE.Quaternion ```
-
-###scale
-``` THREE.Vector3 ```
-
-###lookAt
-``` THREE.Vector3 ```
-
-###frustumCulled
-``` bool ```
-
-###visible
-``` bool ```
-
-###renderOrder
+### renderOrder
 ``` number ```
 
-###castShadow
-``` bool ```
+### quaternion
+``` THREE.Quaternion ```
 
-###receiveShadow
-``` bool ```
-
-###position
+### lookAt
 ``` THREE.Vector3 ```
 
-###rotation
+### frustumCulled
+``` bool ```
+
+### visible
+``` bool ```
+
+### scale
+``` THREE.Vector3 ```
+
+### castShadow
+``` bool ```
+
+### receiveShadow
+``` bool ```
+
+### position
+``` THREE.Vector3 ```
+
+### rotation
 ``` THREE.Euler ```
 
-###name
+### name
 ``` string ```
-

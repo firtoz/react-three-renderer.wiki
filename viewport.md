@@ -1,28 +1,26 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **viewport**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Views]] ▸ **viewport**
 
-### viewport
-
+# viewport
 
 See [THREE.WebGLRenderer.setViewport](http://threejs.org/docs/#Reference/Renderers/WebGLRenderer.setViewport)
 
 It can only be placed into the [root component](React3).
 
-If the [mainCamera](React3#mainCamera) property of the root component is
+If the [mainCamera](react3#maincamera) property of the root component is
 not set, then the scene will be rendered into the viewports.
 
 ## Attributes
-###x
+### x
 ``` number ``` *``` required ```*: The x (px) position of the viewport in the canvas
 
-###y
+### y
 ``` number ``` *``` required ```*: The y (px) position of the viewport in the canvas
 
-###width
+### width
 ``` number ``` *``` required ```*: The width (px) of the viewport in the canvas
 
-###height
+### height
 ``` number ``` *``` required ```*: The height (px) of the viewport in the canvas
 
-###cameraName
+### cameraName
 ``` string ``` *``` required ```*: The name of the camera to render
-

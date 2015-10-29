@@ -1,35 +1,38 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **spriteMaterial**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Materials]] ▸ **spriteMaterial**
 
-### spriteMaterial
+# spriteMaterial
+
+Creates a [THREE.SpriteMaterial](http://threejs.org/docs/#Reference/Materials/SpriteMaterial)
 
 ## Attributes
-###slot
+### slot
 ``` string ```
 
-###transparent
+### transparent
 ``` bool ```
 
-###alphaTest
+### alphaTest
 ``` number ```
 
-###side
+### side
 ``` one of [THREE.FrontSide, THREE.BackSide, THREE.DoubleSide] ```
 
-###opacity
+### opacity
 ``` number ```
 
-###visible
+### visible
 ``` bool ```
 
-###resourceId
-``` string ```
-
-###color
+### color
 ``` one of types [THREE.Color, number, string] ```
 
-###rotation
+### rotation
 ``` number ```
 
-###fog
+### fog
 ``` bool ```
 
+### resourceId
+``` string ```
+
+This component can be added into <[[resources]]/>! See [[Resource Types]] for more information.

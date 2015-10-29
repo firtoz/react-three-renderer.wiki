@@ -1,26 +1,29 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **latheGeometry**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Geometries]] ▸ **latheGeometry**
 
-### latheGeometry
+# latheGeometry
+
+Creates a [THREE.LatheGeometry](http://threejs.org/docs/#Reference/Extras.Geometries/LatheGeometry)
 
 ## Attributes
-###dynamic
-``` bool ```
-
-###name
-``` string ```
-
-###resourceId
-``` string ```
-
-###segments
-``` number ```
-
-###phiStart
-``` number ```
-
-###phiLength
-``` number ```
-
-###points
+### points
 ``` array of THREE.Vector3 ``` *``` required ```*
 
+### dynamic
+``` bool ```
+
+### name
+``` string ```
+
+### segments
+``` number ```
+
+### phiStart
+``` number ```
+
+### phiLength
+``` number ```
+
+### resourceId
+``` string ```
+
+This component can be added into <[[resources]]/>! See [[Resource Types]] for more information.

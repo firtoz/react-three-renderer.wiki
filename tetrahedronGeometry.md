@@ -1,20 +1,23 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **tetrahedronGeometry**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Geometries]] ▸ **tetrahedronGeometry**
 
-### tetrahedronGeometry
+# tetrahedronGeometry
+
+Creates a [THREE.TetrahedronGeometry](http://threejs.org/docs/#Reference/Extras.Geometries/TetrahedronGeometry)
 
 ## Attributes
-###dynamic
+### radius
+``` number ``` *``` required ```*
+
+### detail
+``` number ``` *``` required ```*
+
+### dynamic
 ``` bool ```
 
-###name
+### name
 ``` string ```
 
-###resourceId
+### resourceId
 ``` string ```
 
-###radius
-``` number ``` *``` required ```*
-
-###detail
-``` number ``` *``` required ```*
-
+This component can be added into <[[resources]]/>! See [[Resource Types]] for more information.

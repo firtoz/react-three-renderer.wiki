@@ -1,29 +1,32 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **torusGeometry**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Geometries]] ▸ **torusGeometry**
 
-### torusGeometry
+# torusGeometry
+
+Creates a [THREE.TorusGeometry](http://threejs.org/docs/#Reference/Extras.Geometries/TorusGeometry)
 
 ## Attributes
-###dynamic
+### dynamic
 ``` bool ```
 
-###name
+### name
 ``` string ```
 
-###resourceId
+### radius
+``` number ```
+
+### tube
+``` number ```
+
+### radialSegments
+``` number ```
+
+### tubularSegments
+``` number ```
+
+### arc
+``` number ```
+
+### resourceId
 ``` string ```
 
-###radius
-``` number ```
-
-###tube
-``` number ```
-
-###radialSegments
-``` number ```
-
-###tubularSegments
-``` number ```
-
-###arc
-``` number ```
-
+This component can be added into <[[resources]]/>! See [[Resource Types]] for more information.

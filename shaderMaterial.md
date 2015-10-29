@@ -1,38 +1,45 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **shaderMaterial**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Materials]] ▸ **shaderMaterial**
 
-### shaderMaterial
+# shaderMaterial
+
+Creates a [THREE.ShaderMaterial](http://threejs.org/docs/#Reference/Materials/ShaderMaterial)
 
 ## Attributes
-###slot
-``` string ```
+### vertexShader
+``` string ``` *``` required ```*
 
-###transparent
+### fragmentShader
+``` string ``` *``` required ```*
+
+### visible
 ``` bool ```
 
-###alphaTest
-``` number ```
-
-###side
+### side
 ``` one of [THREE.FrontSide, THREE.BackSide, THREE.DoubleSide] ```
 
-###opacity
+### opacity
 ``` number ```
 
-###visible
+### transparent
 ``` bool ```
 
-###resourceId
+### slot
 ``` string ```
 
-###vertexShader
-``` string ``` *``` required ```*
-
-###fragmentShader
-``` string ``` *``` required ```*
-
-###wireframe
-``` bool ```
-
-###wireframeLinewidth
+### alphaTest
 ``` number ```
 
+### wireframe
+``` bool ```
+
+### wireframeLinewidth
+``` number ```
+
+### resourceId
+``` string ```
+
+## Children:
+  * [[uniforms]]: A container for uniforms. Controls the `uniforms` property for a ShaderMaterial
+  * [[uniform]]: A single uniform value for a shader material
+
+This component can be added into <[[resources]]/>! See [[Resource Types]] for more information.

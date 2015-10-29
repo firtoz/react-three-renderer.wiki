@@ -1,62 +1,63 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **ambientLight**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Objects]] ▸ [[Lights]] ▸ **ambientLight**
 
-### ambientLight
+# ambientLight
+
+Creates a [THREE.AmbientLight]()
 
 ## Attributes
-###quaternion
-``` THREE.Quaternion ```
-
-###scale
-``` THREE.Vector3 ```
-
-###lookAt
-``` THREE.Vector3 ```
-
-###frustumCulled
-``` bool ```
-
-###visible
-``` bool ```
-
-###renderOrder
-``` number ```
-
-###castShadow
-``` bool ```
-
-###receiveShadow
-``` bool ```
-
-###position
-``` THREE.Vector3 ```
-
-###rotation
+### rotation
 ``` THREE.Euler ```
 
-###name
-``` string ```
+### quaternion
+``` THREE.Quaternion ```
 
-###updatesRefreshAllMaterials
+### lookAt
+``` THREE.Vector3 ```
+
+### frustumCulled
 ``` bool ```
 
-###shadowBias
+### visible
+``` bool ```
+
+### renderOrder
 ``` number ```
 
-###shadowDarkness
+### castShadow
+``` bool ```
+
+### receiveShadow
+``` bool ```
+
+### position
+``` THREE.Vector3 ```
+
+### scale
+``` THREE.Vector3 ```
+
+### name
+``` string ```
+
+### updatesRefreshAllMaterials
+``` bool ```
+
+### shadowBias
 ``` number ```
 
-###shadowMapWidth
+### shadowDarkness
 ``` number ```
 
-###shadowMapHeight
+### shadowMapWidth
 ``` number ```
 
-###shadowCameraNear
+### shadowMapHeight
 ``` number ```
 
-###shadowCameraFar
+### shadowCameraNear
 ``` number ```
 
-###color
+### shadowCameraFar
+``` number ```
+
+### color
 ``` one of types [THREE.Color, number, string] ```
-

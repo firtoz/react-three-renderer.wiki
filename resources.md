@@ -1,4 +1,7 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **resources**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Resource Types]] ▸ **resources**
 
-### resources
+# resources
+
+Resource Container
+
 

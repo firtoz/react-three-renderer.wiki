@@ -1,41 +1,42 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **axisHelper**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Objects]] ▸ [[Helpers]] ▸ **axisHelper**
 
-### axisHelper
+# axisHelper
+
+Creates a [THREE.AxisHelper](http://threejs.org/docs/#Reference/Extras.Helpers/AxisHelper)
 
 ## Attributes
-###quaternion
+### castShadow
+``` bool ```
+
+### quaternion
 ``` THREE.Quaternion ```
 
-###scale
+### lookAt
 ``` THREE.Vector3 ```
 
-###lookAt
-``` THREE.Vector3 ```
-
-###frustumCulled
+### frustumCulled
 ``` bool ```
 
-###visible
+### visible
 ``` bool ```
 
-###renderOrder
+### renderOrder
 ``` number ```
 
-###castShadow
-``` bool ```
-
-###receiveShadow
-``` bool ```
-
-###position
+### scale
 ``` THREE.Vector3 ```
 
-###rotation
+### receiveShadow
+``` bool ```
+
+### position
+``` THREE.Vector3 ```
+
+### rotation
 ``` THREE.Euler ```
 
-###name
+### name
 ``` string ```
 
-###size
+### size
 ``` number ```
-

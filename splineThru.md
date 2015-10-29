@@ -1,8 +1,9 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **splineThru**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Shapes]] ▸ [[shape]] ▸ **splineThru**
 
-### splineThru
+# splineThru
+
+Calls [THREE.Path#splineThru](http://threejs.org/docs/#Reference/Extras.Core/Path.splineThru) on the parent shape
 
 ## Attributes
-###points
+### points
 ``` array of THREE.Vector2 ``` *``` required ```*
-

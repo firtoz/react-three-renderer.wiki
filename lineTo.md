@@ -1,11 +1,12 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **lineTo**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Shapes]] ▸ [[shape]] ▸ **lineTo**
 
-### lineTo
+# lineTo
+
+Calls [THREE.Path#lineTo](http://threejs.org/docs/#Reference/Extras.Core/Path.lineTo) on the parent shape
 
 ## Attributes
-###x
+### x
 ``` number ``` *``` required ```*
 
-###y
+### y
 ``` number ``` *``` required ```*
-

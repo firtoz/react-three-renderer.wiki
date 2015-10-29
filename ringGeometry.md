@@ -1,32 +1,35 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **ringGeometry**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Geometries]] ▸ **ringGeometry**
 
-### ringGeometry
+# ringGeometry
+
+Creates a [THREE.RingGeometry](http://threejs.org/docs/#Reference/Extras.Geometries/RingGeometry)
 
 ## Attributes
-###dynamic
+### dynamic
 ``` bool ```
 
-###name
+### name
 ``` string ```
 
-###resourceId
+### innerRadius
+``` number ```
+
+### outerRadius
+``` number ```
+
+### thetaSegments
+``` number ```
+
+### phiSegments
+``` number ```
+
+### thetaStart
+``` number ```
+
+### thetaLength
+``` number ```
+
+### resourceId
 ``` string ```
 
-###innerRadius
-``` number ```
-
-###outerRadius
-``` number ```
-
-###thetaSegments
-``` number ```
-
-###phiSegments
-``` number ```
-
-###thetaStart
-``` number ```
-
-###thetaLength
-``` number ```
-
+This component can be added into <[[resources]]/>! See [[Resource Types]] for more information.

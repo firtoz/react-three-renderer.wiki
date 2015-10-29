@@ -1,38 +1,39 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **object3D**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Objects]] ▸ **object3D**
 
-### object3D
+# object3D
+
+Creates a [THREE.Object3D](http://threejs.org/docs/#Reference/Core/Object3D)
 
 ## Attributes
-###quaternion
-``` THREE.Quaternion ```
-
-###scale
-``` THREE.Vector3 ```
-
-###lookAt
-``` THREE.Vector3 ```
-
-###frustumCulled
-``` bool ```
-
-###visible
-``` bool ```
-
-###renderOrder
+### renderOrder
 ``` number ```
 
-###castShadow
-``` bool ```
+### quaternion
+``` THREE.Quaternion ```
 
-###receiveShadow
-``` bool ```
-
-###position
+### lookAt
 ``` THREE.Vector3 ```
 
-###rotation
+### frustumCulled
+``` bool ```
+
+### visible
+``` bool ```
+
+### scale
+``` THREE.Vector3 ```
+
+### castShadow
+``` bool ```
+
+### receiveShadow
+``` bool ```
+
+### position
+``` THREE.Vector3 ```
+
+### rotation
 ``` THREE.Euler ```
 
-###name
+### name
 ``` string ```
-

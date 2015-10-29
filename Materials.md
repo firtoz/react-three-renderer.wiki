@@ -1,0 +1,21 @@
+> [Wiki](Home) ▸ [[Native Components]] ▸ **Materials**
+
+## Components
+* [[meshBasicMaterial]]: Creates a [THREE.MeshBasicMaterial](http://threejs.org/docs/#Reference/Materials/MeshBasicMaterial)
+* [[meshPhongMaterial]]: Creates a [THREE.MeshPhongMaterial](http://threejs.org/docs/#Reference/Materials/MeshPhongMaterial)
+* [[meshLambertMaterial]]: Creates a [THREE.MeshLambertMaterial](http://threejs.org/docs/#Reference/Materials/MeshLambertMaterial)
+* [[meshDepthMaterial]]: Creates a [THREE.MeshDepthMaterial](http://threejs.org/docs/#Reference/Materials/MeshDepthMaterial)
+* [[meshNormalMaterial]]: Creates a [THREE.MeshNormalMaterial](http://threejs.org/docs/#Reference/Materials/MeshNormalMaterial)
+* [[pointsMaterial]]: Creates a [THREE.PointsMaterial](http://threejs.org/docs/#Reference/Materials/PointsMaterial)
+* [[lineBasicMaterial]]: Creates a [THREE.LineBasicMaterial](http://threejs.org/docs/#Reference/Materials/LineBasicMaterial)
+* [[lineDashedMaterial]]: Creates a [THREE.LineDashedMaterial](http://threejs.org/docs/#Reference/Materials/LineDashedMaterial)
+* [[spriteMaterial]]: Creates a [THREE.SpriteMaterial](http://threejs.org/docs/#Reference/Materials/SpriteMaterial)
+* [[shaderMaterial]]: Creates a [THREE.ShaderMaterial](http://threejs.org/docs/#Reference/Materials/ShaderMaterial)
+  * [[uniforms]]: A container for uniforms. Controls the `uniforms` property for a ShaderMaterial
+  * [[uniform]]: A single uniform value for a shader material
+* TODO:
+  * Material
+  * MeshFaceMaterial
+  * RawShaderMaterial
+  * SpriteCanvasMaterial
+  * SpriteMaterial

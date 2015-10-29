@@ -1,41 +1,42 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **scene**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Objects]] ▸ **scene**
 
-### scene
+# scene
+
+Creates a [THREE.Scene](http://threejs.org/docs/#Reference/Scenes/Scene)
 
 ## Attributes
-###quaternion
+### castShadow
+``` bool ```
+
+### quaternion
 ``` THREE.Quaternion ```
 
-###scale
+### lookAt
 ``` THREE.Vector3 ```
 
-###lookAt
-``` THREE.Vector3 ```
-
-###frustumCulled
+### frustumCulled
 ``` bool ```
 
-###visible
+### visible
 ``` bool ```
 
-###renderOrder
+### renderOrder
 ``` number ```
 
-###castShadow
-``` bool ```
-
-###receiveShadow
-``` bool ```
-
-###position
+### scale
 ``` THREE.Vector3 ```
 
-###rotation
+### receiveShadow
+``` bool ```
+
+### position
+``` THREE.Vector3 ```
+
+### rotation
 ``` THREE.Euler ```
 
-###name
+### name
 ``` string ```
 
-###fog
+### fog
 ``` THREE.Fog ```
-

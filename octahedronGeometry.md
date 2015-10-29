@@ -1,20 +1,23 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **octahedronGeometry**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Geometries]] ▸ **octahedronGeometry**
 
-### octahedronGeometry
+# octahedronGeometry
+
+Creates a [THREE.OctahedronGeometry](http://threejs.org/docs/#Reference/Extras.Geometries/OctahedronGeometry)
 
 ## Attributes
-###dynamic
+### radius
+``` number ``` *``` required ```*
+
+### detail
+``` number ``` *``` required ```*
+
+### dynamic
 ``` bool ```
 
-###name
+### name
 ``` string ```
 
-###resourceId
+### resourceId
 ``` string ```
 
-###radius
-``` number ``` *``` required ```*
-
-###detail
-``` number ``` *``` required ```*
-
+This component can be added into <[[resources]]/>! See [[Resource Types]] for more information.

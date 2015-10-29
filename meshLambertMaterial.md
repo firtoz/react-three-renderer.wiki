@@ -1,38 +1,41 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **meshLambertMaterial**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Materials]] ▸ **meshLambertMaterial**
 
-### meshLambertMaterial
+# meshLambertMaterial
+
+Creates a [THREE.MeshLambertMaterial](http://threejs.org/docs/#Reference/Materials/MeshLambertMaterial)
 
 ## Attributes
-###slot
-``` string ```
-
-###transparent
+### visible
 ``` bool ```
 
-###alphaTest
+### slot
+``` string ```
+
+### alphaTest
 ``` number ```
 
-###side
+### side
 ``` one of [THREE.FrontSide, THREE.BackSide, THREE.DoubleSide] ```
 
-###opacity
+### opacity
 ``` number ```
 
-###visible
+### transparent
 ``` bool ```
 
-###resourceId
+### color
+``` one of types [THREE.Color, number, string] ```
+
+### emissive
+``` one of types [THREE.Color, number, string] ```
+
+### wireframe
+``` bool ```
+
+### wireframeLinewidth
+``` number ```
+
+### resourceId
 ``` string ```
 
-###color
-``` one of types [THREE.Color, number, string] ```
-
-###emissive
-``` one of types [THREE.Color, number, string] ```
-
-###wireframe
-``` bool ```
-
-###wireframeLinewidth
-``` number ```
-
+This component can be added into <[[resources]]/>! See [[Resource Types]] for more information.

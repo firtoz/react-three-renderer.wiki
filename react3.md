@@ -1,56 +1,57 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **react3**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Advanced]] ▸ **react3**
 
-### react3
+# react3
+
+Handles renderer and canvas configuration.
 
 ## Attributes
-###gammaInput
-``` bool ```
-
-###gammaOutput
-``` bool ```
-
-###sortObjects
-``` bool ```
-
-###context
+### context
 ``` string ``` *``` required ```*
 
-###mainCamera
-``` string ```
-
-###canvas
+### canvas
 ``` HTMLCanvasElement ``` *``` required ```*
 
-###onAnimate
-``` function ```
-
-###clearColor
-``` one of types [THREE.Color, number, string] ```
-
-###shadowMapEnabled
-``` bool ```
-
-###shadowMapType
-``` one of [THREE.BasicShadowMap, THREE.PCFShadowMap, THREE.PCFSoftShadowMap] ```
-
-###shadowMapCullFace
-``` one of [THREE.CullFaceNone, THREE.CullFaceBack, THREE.CullFaceFront, THREE.CullFaceFrontBack] ```
-
-###shadowMapDebug
-``` bool ```
-
-###onRecreateCanvas
+### onRecreateCanvas
 ``` function ``` *``` required ```*
 
-###pixelRatio
+### width
+``` number ``` *``` required ```*
+
+### height
+``` number ``` *``` required ```*
+
+### shadowMapEnabled
+``` bool ```
+
+### onAnimate
+``` function ```
+
+### clearColor
+``` one of types [THREE.Color, number, string] ```
+
+### gammaOutput
+``` bool ```
+
+### shadowMapType
+``` one of [THREE.BasicShadowMap, THREE.PCFShadowMap, THREE.PCFSoftShadowMap] ```
+
+### shadowMapCullFace
+``` one of [THREE.CullFaceNone, THREE.CullFaceBack, THREE.CullFaceFront, THREE.CullFaceFrontBack] ```
+
+### shadowMapDebug
+``` bool ```
+
+### gammaInput
+``` bool ```
+
+### pixelRatio
 ``` number ```
 
-###width
-``` number ``` *``` required ```*
+### mainCamera
+``` string ```
 
-###height
-``` number ``` *``` required ```*
+### sortObjects
+``` bool ```
 
-###antialias
+### antialias
 ``` one of types [bool, number] ```
-

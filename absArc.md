@@ -1,23 +1,24 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **absArc**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Shapes]] ▸ [[shape]] ▸ **absArc**
 
-### absArc
+# absArc
+
+Calls [THREE.Path#absArc](http://threejs.org/docs/#Reference/Extras.Core/Path.absArc) on the parent shape
 
 ## Attributes
-###x
+### x
 ``` number ``` *``` required ```*
 
-###y
+### y
 ``` number ``` *``` required ```*
 
-###radius
+### radius
 ``` number ``` *``` required ```*
 
-###startAngle
+### startAngle
 ``` number ``` *``` required ```*
 
-###endAngle
+### endAngle
 ``` number ``` *``` required ```*
 
-###clockwise
+### clockwise
 ``` bool ``` *``` required ```*
-

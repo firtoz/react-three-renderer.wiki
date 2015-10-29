@@ -1,23 +1,24 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **bezierCurveTo**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Shapes]] ▸ [[shape]] ▸ **bezierCurveTo**
 
-### bezierCurveTo
+# bezierCurveTo
+
+Calls [THREE.Path#bezierCurveTo](http://threejs.org/docs/#Reference/Extras.Core/Path.bezierCurveTo) on the parent shape
 
 ## Attributes
-###cp1X
+### cp1X
 ``` number ``` *``` required ```*
 
-###cp1Y
+### cp1Y
 ``` number ``` *``` required ```*
 
-###cp2X
+### cp2X
 ``` number ``` *``` required ```*
 
-###cp2Y
+### cp2Y
 ``` number ``` *``` required ```*
 
-###aX
+### aX
 ``` number ``` *``` required ```*
 
-###aY
+### aY
 ``` number ``` *``` required ```*
-

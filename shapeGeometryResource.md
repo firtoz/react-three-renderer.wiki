@@ -1,14 +1,15 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **shapeGeometryResource**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Resource Types]] ▸ **shapeGeometryResource**
 
-### shapeGeometryResource
+# shapeGeometryResource
+
+Reference to a material created from a shape resource
 
 ## Attributes
-###resourceId
+### resourceId
 ``` string ``` *``` required ```*
 
-###type
+### type
 ``` one of [points, spacedPoints, shape] ``` *``` required ```*
 
-###divisions
+### divisions
 ``` number ```
-

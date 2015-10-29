@@ -1,8 +1,9 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **shapeResource**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Resource Types]] ▸ **shapeResource**
 
-### shapeResource
+# shapeResource
+
+Reference to a shape resource
 
 ## Attributes
-###resourceId
+### resourceId
 ``` string ``` *``` required ```*
-

@@ -1,8 +1,9 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **materialResource**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Resource Types]] ▸ **materialResource**
 
-### materialResource
+# materialResource
+
+Reference to a material resource
 
 ## Attributes
-###resourceId
+### resourceId
 ``` string ``` *``` required ```*
-

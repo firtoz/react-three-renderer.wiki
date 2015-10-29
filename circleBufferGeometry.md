@@ -1,26 +1,29 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **circleBufferGeometry**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Geometries]] ▸ **circleBufferGeometry**
 
-### circleBufferGeometry
+# circleBufferGeometry
+
+Creates a [THREE.CircleBufferGeometry](http://threejs.org/docs/#Reference/Extras.Geometries/CircleBufferGeometry)
 
 ## Attributes
-###dynamic
+### dynamic
 ``` bool ```
 
-###name
+### name
 ``` string ```
 
-###resourceId
+### radius
+``` number ```
+
+### segments
+``` number ```
+
+### thetaStart
+``` number ```
+
+### thetaLength
+``` number ```
+
+### resourceId
 ``` string ```
 
-###radius
-``` number ```
-
-###segments
-``` number ```
-
-###thetaStart
-``` number ```
-
-###thetaLength
-``` number ```
-
+This component can be added into <[[resources]]/>! See [[Resource Types]] for more information.

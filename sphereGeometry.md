@@ -1,35 +1,38 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **sphereGeometry**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Geometries]] ▸ **sphereGeometry**
 
-### sphereGeometry
+# sphereGeometry
+
+Creates a [THREE.SphereGeometry](http://threejs.org/docs/#Reference/Extras.Geometries/SphereGeometry)
 
 ## Attributes
-###dynamic
+### dynamic
 ``` bool ```
 
-###name
+### name
 ``` string ```
 
-###resourceId
+### radius
+``` number ```
+
+### phiStart
+``` number ```
+
+### phiLength
+``` number ```
+
+### thetaStart
+``` number ```
+
+### thetaLength
+``` number ```
+
+### widthSegments
+``` number ```
+
+### heightSegments
+``` number ```
+
+### resourceId
 ``` string ```
 
-###radius
-``` number ```
-
-###phiStart
-``` number ```
-
-###phiLength
-``` number ```
-
-###thetaStart
-``` number ```
-
-###thetaLength
-``` number ```
-
-###widthSegments
-``` number ```
-
-###heightSegments
-``` number ```
-
+This component can be added into <[[resources]]/>! See [[Resource Types]] for more information.

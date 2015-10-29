@@ -1,8 +1,9 @@
-> [Wiki](Home) ▸ [[Native Components]] ▸ **geometryResource**
+> [Wiki](Home) ▸ [[Native Components]] ▸ [[Resource Types]] ▸ **geometryResource**
 
-### geometryResource
+# geometryResource
+
+Reference to a geometry resource
 
 ## Attributes
-###resourceId
+### resourceId
 ``` string ``` *``` required ```*
-

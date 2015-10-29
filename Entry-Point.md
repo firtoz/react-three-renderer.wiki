@@ -2,19 +2,19 @@
 
 # Entry Point (React3)
 
-` var React3 = require('react-three-renderer') `
+```js
+import React3 from 'react-three-renderer';
+```
 
 React3 is a regular React Component that places a canvas on the page.
 
-When React3 is mounted, it initializes a THREE.js webgl renderer.
+When React3 is mounted, an instance of React3Renderer is used to render a [&lt;react3&gt;](react3) internal component into the canvas.
 
-Afterwards, it repeatedly requests animation frames from the browser.
+The react3 internal component repeatedly requests animation frames from the browser.
 
 Every frame it re-renders the whole scene.
 
-The renderer properties are configured through a [&lt;react3&gt;](react3) component.
-
-All of the attributes are passed to [&lt;react3&gt;](react3).
+The attributes are passed on to the react3 internal component so that it can configure the renderer.
 
 ## Additional Attributes:
 ### canvasStyle

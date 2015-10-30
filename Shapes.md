@@ -1,5 +1,7 @@
 > [Wiki](Home) ▸ [[Internal Components]] ▸ **Shapes**
 
+# Shapes
+
 ## Components
 * [[shape]]: Creates a [THREE.Shape](http://threejs.org/docs/#Reference/Extras.Core/Shape)
   * [[moveTo]]: Calls [THREE.Path#moveTo](http://threejs.org/docs/#Reference/Extras.Core/Path.moveTo) on the parent shape

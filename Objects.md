@@ -1,5 +1,7 @@
 > [Wiki](Home) ▸ [[Internal Components]] ▸ **Objects**
 
+# Objects
+
 Entities that can be added into a [[scene]]
 
 ## Components

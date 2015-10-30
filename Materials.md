@@ -1,5 +1,7 @@
 > [Wiki](Home) ▸ [[Internal Components]] ▸ **Materials**
 
+# Materials
+
 ## Components
 * [[meshBasicMaterial]]: Creates a [THREE.MeshBasicMaterial](http://threejs.org/docs/#Reference/Materials/MeshBasicMaterial)
 * [[meshPhongMaterial]]: Creates a [THREE.MeshPhongMaterial](http://threejs.org/docs/#Reference/Materials/MeshPhongMaterial)

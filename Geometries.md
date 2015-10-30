@@ -1,5 +1,7 @@
 > [Wiki](Home) ▸ [[Internal Components]] ▸ **Geometries**
 
+# Geometries
+
 ## Components
 * [[geometry]]: Creates a [THREE.Geometry](http://threejs.org/docs/#Reference/Extras.Geometries/Geometry)
 * [[boxGeometry]]: Creates a [THREE.BoxGeometry](http://threejs.org/docs/#Reference/Extras.Geometries/BoxGeometry)

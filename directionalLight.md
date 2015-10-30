@@ -2,7 +2,7 @@
 
 # directionalLight
 
-Creates a [THREE.DirectionalLight]()
+Creates a [THREE.DirectionalLight](http://threejs.org/docs/#Reference/Lights/DirectionalLight)
 
 ## Attributes
 ### shadowBias

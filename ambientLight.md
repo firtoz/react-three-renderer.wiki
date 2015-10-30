@@ -2,7 +2,7 @@
 
 # ambientLight
 
-Creates a [THREE.AmbientLight]()
+Creates a [THREE.AmbientLight](http://threejs.org/docs/#Reference/Lights/AmbientLight)
 
 ## Attributes
 ### rotation

@@ -2,6 +2,8 @@
 
 # pointLight
 
+Creates a [THREE.PointLight](http://threejs.org/docs/#Reference/Lights/PointLight)
+
 ## Attributes
 ### updatesRefreshAllMaterials
 ``` bool ```

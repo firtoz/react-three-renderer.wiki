@@ -2,7 +2,7 @@
 
 # spotLight
 
-Creates a [THREE.PointLight]()
+Creates a [THREE.SpotLight](http://threejs.org/docs/#Reference/Lights/SpotLight)
 
 ## Attributes
 ### shadowBias

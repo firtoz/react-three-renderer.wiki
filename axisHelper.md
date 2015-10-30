@@ -5,11 +5,14 @@
 Creates a [THREE.AxisHelper](http://threejs.org/docs/#Reference/Extras.Helpers/AxisHelper)
 
 ## Attributes
-### castShadow
-``` bool ```
+### name
+``` string ```
 
 ### quaternion
 ``` THREE.Quaternion ```
+
+### scale
+``` THREE.Vector3 ```
 
 ### lookAt
 ``` THREE.Vector3 ```
@@ -23,8 +26,8 @@ Creates a [THREE.AxisHelper](http://threejs.org/docs/#Reference/Extras.Helpers/A
 ### renderOrder
 ``` number ```
 
-### scale
-``` THREE.Vector3 ```
+### castShadow
+``` bool ```
 
 ### receiveShadow
 ``` bool ```
@@ -34,9 +37,6 @@ Creates a [THREE.AxisHelper](http://threejs.org/docs/#Reference/Extras.Helpers/A
 
 ### rotation
 ``` THREE.Euler ```
-
-### name
-``` string ```
 
 ### size
 ``` number ```

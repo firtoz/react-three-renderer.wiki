@@ -5,11 +5,11 @@
 Creates a [THREE.CylinderGeometry](http://threejs.org/docs/#Reference/Extras.Geometries/CylinderGeometry)
 
 ## Attributes
-### radialSegments
-``` number ```
-
 ### dynamic
 ``` bool ```
+
+### name
+``` string ```
 
 ### radiusTop
 ``` number ```
@@ -20,8 +20,8 @@ Creates a [THREE.CylinderGeometry](http://threejs.org/docs/#Reference/Extras.Geo
 ### height
 ``` number ```
 
-### name
-``` string ```
+### radialSegments
+``` number ```
 
 ### heightSegments
 ``` number ```

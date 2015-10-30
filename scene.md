@@ -5,11 +5,14 @@
 Creates a [THREE.Scene](http://threejs.org/docs/#Reference/Scenes/Scene)
 
 ## Attributes
-### castShadow
-``` bool ```
+### name
+``` string ```
 
 ### quaternion
 ``` THREE.Quaternion ```
+
+### scale
+``` THREE.Vector3 ```
 
 ### lookAt
 ``` THREE.Vector3 ```
@@ -23,8 +26,8 @@ Creates a [THREE.Scene](http://threejs.org/docs/#Reference/Scenes/Scene)
 ### renderOrder
 ``` number ```
 
-### scale
-``` THREE.Vector3 ```
+### castShadow
+``` bool ```
 
 ### receiveShadow
 ``` bool ```
@@ -34,9 +37,6 @@ Creates a [THREE.Scene](http://threejs.org/docs/#Reference/Scenes/Scene)
 
 ### rotation
 ``` THREE.Euler ```
-
-### name
-``` string ```
 
 ### fog
 ``` THREE.Fog ```

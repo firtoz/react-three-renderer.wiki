@@ -3,14 +3,15 @@
 # extrudeGeometry
 
 Creates a [THREE.ExtrudeGeometry](http://threejs.org/docs/#Reference/Extras.Geometries/ExtrudeGeometry)
+
 It then wraps this with a [THREE.BufferGeometry](http://threejs.org/docs/#Reference/Extras.Geometries/BufferGeometry). This is to prevent having to remount the component every time anything changes.
 
 ## Attributes
-### bevelSegments
-``` any ```
-
 ### dynamic
 ``` bool ```
+
+### name
+``` string ```
 
 ### shapes
 ``` array of THREE.Shape ```
@@ -27,8 +28,8 @@ It then wraps this with a [THREE.BufferGeometry](http://threejs.org/docs/#Refere
 ### bevelSize
 ``` any ```
 
-### name
-``` string ```
+### bevelSegments
+``` any ```
 
 ### bevelEnabled
 ``` any ```

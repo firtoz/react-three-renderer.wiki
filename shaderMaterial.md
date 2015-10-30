@@ -11,8 +11,14 @@ Creates a [THREE.ShaderMaterial](http://threejs.org/docs/#Reference/Materials/Sh
 ### fragmentShader
 ``` string ``` *``` required ```*
 
-### visible
+### slot
+``` string ```
+
+### transparent
 ``` bool ```
+
+### alphaTest
+``` number ```
 
 ### side
 ``` one of [THREE.FrontSide, THREE.BackSide, THREE.DoubleSide] ```
@@ -20,14 +26,8 @@ Creates a [THREE.ShaderMaterial](http://threejs.org/docs/#Reference/Materials/Sh
 ### opacity
 ``` number ```
 
-### transparent
+### visible
 ``` bool ```
-
-### slot
-``` string ```
-
-### alphaTest
-``` number ```
 
 ### wireframe
 ``` bool ```

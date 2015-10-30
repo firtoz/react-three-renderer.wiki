@@ -5,11 +5,14 @@
 Creates a [THREE.SpotLight](http://threejs.org/docs/#Reference/Lights/SpotLight)
 
 ## Attributes
-### shadowBias
-``` number ```
+### name
+``` string ```
 
 ### quaternion
 ``` THREE.Quaternion ```
+
+### scale
+``` THREE.Vector3 ```
 
 ### lookAt
 ``` THREE.Vector3 ```
@@ -35,14 +38,11 @@ Creates a [THREE.SpotLight](http://threejs.org/docs/#Reference/Lights/SpotLight)
 ### rotation
 ``` THREE.Euler ```
 
-### name
-``` string ```
-
 ### updatesRefreshAllMaterials
 ``` bool ```
 
-### scale
-``` THREE.Vector3 ```
+### shadowBias
+``` number ```
 
 ### shadowDarkness
 ``` number ```

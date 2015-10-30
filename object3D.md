@@ -5,11 +5,14 @@
 Creates a [THREE.Object3D](http://threejs.org/docs/#Reference/Core/Object3D)
 
 ## Attributes
-### renderOrder
-``` number ```
+### name
+``` string ```
 
 ### quaternion
 ``` THREE.Quaternion ```
+
+### scale
+``` THREE.Vector3 ```
 
 ### lookAt
 ``` THREE.Vector3 ```
@@ -20,8 +23,8 @@ Creates a [THREE.Object3D](http://threejs.org/docs/#Reference/Core/Object3D)
 ### visible
 ``` bool ```
 
-### scale
-``` THREE.Vector3 ```
+### renderOrder
+``` number ```
 
 ### castShadow
 ``` bool ```
@@ -34,9 +37,6 @@ Creates a [THREE.Object3D](http://threejs.org/docs/#Reference/Core/Object3D)
 
 ### rotation
 ``` THREE.Euler ```
-
-### name
-``` string ```
 
 ===
 

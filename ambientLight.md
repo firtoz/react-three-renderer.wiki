@@ -5,11 +5,14 @@
 Creates a [THREE.AmbientLight](http://threejs.org/docs/#Reference/Lights/AmbientLight)
 
 ## Attributes
-### rotation
-``` THREE.Euler ```
+### name
+``` string ```
 
 ### quaternion
 ``` THREE.Quaternion ```
+
+### scale
+``` THREE.Vector3 ```
 
 ### lookAt
 ``` THREE.Vector3 ```
@@ -32,11 +35,8 @@ Creates a [THREE.AmbientLight](http://threejs.org/docs/#Reference/Lights/Ambient
 ### position
 ``` THREE.Vector3 ```
 
-### scale
-``` THREE.Vector3 ```
-
-### name
-``` string ```
+### rotation
+``` THREE.Euler ```
 
 ### updatesRefreshAllMaterials
 ``` bool ```

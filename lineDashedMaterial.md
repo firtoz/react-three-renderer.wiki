@@ -5,11 +5,11 @@
 Creates a [THREE.LineDashedMaterial](http://threejs.org/docs/#Reference/Materials/LineDashedMaterial)
 
 ## Attributes
-### scale
-``` number ```
-
 ### slot
 ``` string ```
+
+### transparent
+``` bool ```
 
 ### alphaTest
 ``` number ```
@@ -29,8 +29,8 @@ Creates a [THREE.LineDashedMaterial](http://threejs.org/docs/#Reference/Material
 ### linewidth
 ``` number ```
 
-### transparent
-``` bool ```
+### scale
+``` number ```
 
 ### gapSize
 ``` number ```

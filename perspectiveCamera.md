@@ -5,11 +5,14 @@
 Creates a [THREE.PerspectiveCamera](http://threejs.org/docs/#Reference/Cameras/PerspectiveCamera)
 
 ## Attributes
-### receiveShadow
-``` bool ```
+### name
+``` string ```
 
 ### quaternion
 ``` THREE.Quaternion ```
+
+### scale
+``` THREE.Vector3 ```
 
 ### lookAt
 ``` THREE.Vector3 ```
@@ -26,17 +29,14 @@ Creates a [THREE.PerspectiveCamera](http://threejs.org/docs/#Reference/Cameras/P
 ### castShadow
 ``` bool ```
 
-### scale
-``` THREE.Vector3 ```
+### receiveShadow
+``` bool ```
 
 ### position
 ``` THREE.Vector3 ```
 
 ### rotation
 ``` THREE.Euler ```
-
-### name
-``` string ```
 
 ### fov
 ``` number ```

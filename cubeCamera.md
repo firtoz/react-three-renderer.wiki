@@ -8,8 +8,14 @@ Creates a [THREE.CubeCamera](http://threejs.org/docs/#Reference/Cameras/CubeCame
 ### cubeResolution
 ``` number ``` *``` required ```*
 
+### name
+``` string ```
+
 ### quaternion
 ``` THREE.Quaternion ```
+
+### scale
+``` THREE.Vector3 ```
 
 ### lookAt
 ``` THREE.Vector3 ```
@@ -26,8 +32,8 @@ Creates a [THREE.CubeCamera](http://threejs.org/docs/#Reference/Cameras/CubeCame
 ### castShadow
 ``` bool ```
 
-### scale
-``` THREE.Vector3 ```
+### receiveShadow
+``` bool ```
 
 ### position
 ``` THREE.Vector3 ```
@@ -35,17 +41,11 @@ Creates a [THREE.CubeCamera](http://threejs.org/docs/#Reference/Cameras/CubeCame
 ### rotation
 ``` THREE.Euler ```
 
-### name
-``` string ```
-
 ### near
 ``` number ```
 
 ### far
 ``` number ```
-
-### receiveShadow
-``` bool ```
 
 ===
 

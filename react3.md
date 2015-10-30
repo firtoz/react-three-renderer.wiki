@@ -20,8 +20,17 @@ See [React3](Entry-Point). Handles renderer and canvas configuration.
 ### height
 ``` number ``` *``` required ```*
 
-### shadowMapEnabled
+### gammaInput
 ``` bool ```
+
+### gammaOutput
+``` bool ```
+
+### sortObjects
+``` bool ```
+
+### mainCamera
+``` string ```
 
 ### onAnimate
 ``` function ```
@@ -29,7 +38,7 @@ See [React3](Entry-Point). Handles renderer and canvas configuration.
 ### clearColor
 ``` one of types [THREE.Color, number, string] ```
 
-### gammaOutput
+### shadowMapEnabled
 ``` bool ```
 
 ### shadowMapType
@@ -41,17 +50,8 @@ See [React3](Entry-Point). Handles renderer and canvas configuration.
 ### shadowMapDebug
 ``` bool ```
 
-### gammaInput
-``` bool ```
-
 ### pixelRatio
 ``` number ```
-
-### mainCamera
-``` string ```
-
-### sortObjects
-``` bool ```
 
 ### antialias
 ``` one of types [bool, number] ```

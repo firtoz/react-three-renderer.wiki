@@ -5,11 +5,14 @@
 Creates a THREE.Group
 
 ## Attributes
-### renderOrder
-``` number ```
+### name
+``` string ```
 
 ### quaternion
 ``` THREE.Quaternion ```
+
+### scale
+``` THREE.Vector3 ```
 
 ### lookAt
 ``` THREE.Vector3 ```
@@ -20,8 +23,8 @@ Creates a THREE.Group
 ### visible
 ``` bool ```
 
-### scale
-``` THREE.Vector3 ```
+### renderOrder
+``` number ```
 
 ### castShadow
 ``` bool ```
@@ -34,9 +37,6 @@ Creates a THREE.Group
 
 ### rotation
 ``` THREE.Euler ```
-
-### name
-``` string ```
 
 ===
 

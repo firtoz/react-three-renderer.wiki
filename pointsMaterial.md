@@ -5,11 +5,11 @@
 Creates a [THREE.PointsMaterial](http://threejs.org/docs/#Reference/Materials/PointsMaterial)
 
 ## Attributes
-### color
-``` one of types [THREE.Color, number, string] ```
-
 ### slot
 ``` string ```
+
+### transparent
+``` bool ```
 
 ### alphaTest
 ``` number ```
@@ -23,8 +23,8 @@ Creates a [THREE.PointsMaterial](http://threejs.org/docs/#Reference/Materials/Po
 ### visible
 ``` bool ```
 
-### transparent
-``` bool ```
+### color
+``` one of types [THREE.Color, number, string] ```
 
 ### size
 ``` number ```

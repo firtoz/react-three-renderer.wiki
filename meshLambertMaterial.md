@@ -5,11 +5,11 @@
 Creates a [THREE.MeshLambertMaterial](http://threejs.org/docs/#Reference/Materials/MeshLambertMaterial)
 
 ## Attributes
-### visible
-``` bool ```
-
 ### slot
 ``` string ```
+
+### transparent
+``` bool ```
 
 ### alphaTest
 ``` number ```
@@ -20,7 +20,7 @@ Creates a [THREE.MeshLambertMaterial](http://threejs.org/docs/#Reference/Materia
 ### opacity
 ``` number ```
 
-### transparent
+### visible
 ``` bool ```
 
 ### color

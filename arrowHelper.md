@@ -5,11 +5,14 @@
 Creates a [THREE.ArrowHelper](http://threejs.org/docs/#Reference/Extras.Helpers/ArrowHelper)
 
 ## Attributes
-### position
-``` THREE.Vector3 ```
+### name
+``` string ```
 
 ### quaternion
 ``` THREE.Quaternion ```
+
+### scale
+``` THREE.Vector3 ```
 
 ### lookAt
 ``` THREE.Vector3 ```
@@ -29,14 +32,11 @@ Creates a [THREE.ArrowHelper](http://threejs.org/docs/#Reference/Extras.Helpers/
 ### receiveShadow
 ``` bool ```
 
-### scale
+### position
 ``` THREE.Vector3 ```
 
 ### rotation
 ``` THREE.Euler ```
-
-### name
-``` string ```
 
 ### dir
 ``` THREE.Vector3 ```

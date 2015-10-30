@@ -17,8 +17,23 @@ Creates a [THREE.OrthographicCamera](http://threejs.org/docs/#Reference/Cameras/
 ### bottom
 ``` number ``` *``` required ```*
 
-### position
+### name
+``` string ```
+
+### quaternion
+``` THREE.Quaternion ```
+
+### scale
 ``` THREE.Vector3 ```
+
+### lookAt
+``` THREE.Vector3 ```
+
+### frustumCulled
+``` bool ```
+
+### visible
+``` bool ```
 
 ### renderOrder
 ``` number ```
@@ -29,26 +44,11 @@ Creates a [THREE.OrthographicCamera](http://threejs.org/docs/#Reference/Cameras/
 ### receiveShadow
 ``` bool ```
 
-### scale
+### position
 ``` THREE.Vector3 ```
 
 ### rotation
 ``` THREE.Euler ```
-
-### name
-``` string ```
-
-### quaternion
-``` THREE.Quaternion ```
-
-### lookAt
-``` THREE.Vector3 ```
-
-### frustumCulled
-``` bool ```
-
-### visible
-``` bool ```
 
 ### near
 ``` number ```

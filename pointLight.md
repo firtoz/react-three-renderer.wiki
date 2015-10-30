@@ -5,11 +5,14 @@
 Creates a [THREE.PointLight](http://threejs.org/docs/#Reference/Lights/PointLight)
 
 ## Attributes
-### updatesRefreshAllMaterials
-``` bool ```
+### name
+``` string ```
 
 ### quaternion
 ``` THREE.Quaternion ```
+
+### scale
+``` THREE.Vector3 ```
 
 ### lookAt
 ``` THREE.Vector3 ```
@@ -35,11 +38,8 @@ Creates a [THREE.PointLight](http://threejs.org/docs/#Reference/Lights/PointLigh
 ### rotation
 ``` THREE.Euler ```
 
-### name
-``` string ```
-
-### scale
-``` THREE.Vector3 ```
+### updatesRefreshAllMaterials
+``` bool ```
 
 ### shadowBias
 ``` number ```

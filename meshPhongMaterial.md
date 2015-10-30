@@ -5,11 +5,11 @@
 Creates a [THREE.MeshPhongMaterial](http://threejs.org/docs/#Reference/Materials/MeshPhongMaterial)
 
 ## Attributes
-### specular
-``` one of types [THREE.Color, number, string] ```
-
 ### slot
 ``` string ```
+
+### transparent
+``` bool ```
 
 ### alphaTest
 ``` number ```
@@ -26,8 +26,8 @@ Creates a [THREE.MeshPhongMaterial](http://threejs.org/docs/#Reference/Materials
 ### color
 ``` one of types [THREE.Color, number, string] ```
 
-### transparent
-``` bool ```
+### specular
+``` one of types [THREE.Color, number, string] ```
 
 ### emissive
 ``` one of types [THREE.Color, number, string] ```

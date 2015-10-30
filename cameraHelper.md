@@ -8,8 +8,14 @@ Creates a [THREE.CameraHelper](http://threejs.org/docs/#Reference/Extras.Helpers
 ### cameraName
 ``` string ``` *``` required ```*
 
+### name
+``` string ```
+
 ### quaternion
 ``` THREE.Quaternion ```
+
+### scale
+``` THREE.Vector3 ```
 
 ### lookAt
 ``` THREE.Vector3 ```
@@ -23,8 +29,8 @@ Creates a [THREE.CameraHelper](http://threejs.org/docs/#Reference/Extras.Helpers
 ### renderOrder
 ``` number ```
 
-### scale
-``` THREE.Vector3 ```
+### castShadow
+``` bool ```
 
 ### receiveShadow
 ``` bool ```
@@ -34,12 +40,6 @@ Creates a [THREE.CameraHelper](http://threejs.org/docs/#Reference/Extras.Helpers
 
 ### rotation
 ``` THREE.Euler ```
-
-### name
-``` string ```
-
-### castShadow
-``` bool ```
 
 ===
 

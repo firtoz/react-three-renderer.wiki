@@ -5,11 +5,14 @@
 Creates a [THREE.Points](http://threejs.org/docs/#Reference/Objects/Points)
 
 ## Attributes
-### renderOrder
-``` number ```
+### name
+``` string ```
 
 ### quaternion
 ``` THREE.Quaternion ```
+
+### scale
+``` THREE.Vector3 ```
 
 ### lookAt
 ``` THREE.Vector3 ```
@@ -20,8 +23,8 @@ Creates a [THREE.Points](http://threejs.org/docs/#Reference/Objects/Points)
 ### visible
 ``` bool ```
 
-### scale
-``` THREE.Vector3 ```
+### renderOrder
+``` number ```
 
 ### castShadow
 ``` bool ```
@@ -34,9 +37,6 @@ Creates a [THREE.Points](http://threejs.org/docs/#Reference/Objects/Points)
 
 ### rotation
 ``` THREE.Euler ```
-
-### name
-``` string ```
 
 ===
 

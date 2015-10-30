@@ -56,4 +56,7 @@ Creates a [THREE.ArrowHelper](http://threejs.org/docs/#Reference/Extras.Helpers/
 ### headWidth
 ``` number ```
 
-> [View Source](../blob/master/src/descriptors/Object/Helper/ArrowHelperDescriptor.js)
+===
+
+|**[View Source](../blob/master/src/descriptors/Object/Helper/ArrowHelperDescriptor.js)**|
+ ---|

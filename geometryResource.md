@@ -8,4 +8,7 @@ Reference to a geometry resource
 ### resourceId
 ``` string ``` *``` required ```*
 
-> [View Source](../blob/master/src/descriptors/Resource/GeometryResourceDescriptor.js)
+===
+
+|**[View Source](../blob/master/src/descriptors/Resource/GeometryResourceDescriptor.js)**|
+ ---|

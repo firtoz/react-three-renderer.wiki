@@ -77,4 +77,7 @@ Creates a [THREE.DirectionalLight]()
 ### color
 ``` one of types [THREE.Color, number, string] ```
 
-> [View Source](../blob/master/src/descriptors/Light/DirectionalLightDescriptor.js)
+===
+
+|**[View Source](../blob/master/src/descriptors/Light/DirectionalLightDescriptor.js)**|
+ ---|

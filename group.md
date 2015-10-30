@@ -38,4 +38,7 @@ Creates a THREE.Group
 ### name
 ``` string ```
 
-> [View Source](../blob/master/src/descriptors/Object/GroupDescriptor.js)
+===
+
+|**[View Source](../blob/master/src/descriptors/Object/GroupDescriptor.js)**|
+ ---|

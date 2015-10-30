@@ -47,4 +47,7 @@ Creates a [THREE.CubeCamera](http://threejs.org/docs/#Reference/Cameras/CubeCame
 ### receiveShadow
 ``` bool ```
 
-> [View Source](../blob/master/src/descriptors/Object/Camera/CubeCameraDescriptor.js)
+===
+
+|**[View Source](../blob/master/src/descriptors/Object/Camera/CubeCameraDescriptor.js)**|
+ ---|

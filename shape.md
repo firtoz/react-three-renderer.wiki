@@ -23,4 +23,7 @@ Creates a [THREE.Shape](http://threejs.org/docs/#Reference/Extras.Core/Shape)
 
 This component can be added into [&lt;resources/&gt;](resources)! See [[Resource Types]] for more information.
 
-> [View Source](../blob/master/src/descriptors/Geometry/Shapes/ShapeDescriptor.js)
+===
+
+|**[View Source](../blob/master/src/descriptors/Geometry/Shapes/ShapeDescriptor.js)**|
+ ---|

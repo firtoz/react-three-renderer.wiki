@@ -8,4 +8,7 @@ Calls [THREE.Path#splineThru](http://threejs.org/docs/#Reference/Extras.Core/Pat
 ### points
 ``` array of THREE.Vector2 ``` *``` required ```*
 
-> [View Source](../blob/master/src/descriptors/Geometry/Shapes/SplineThruDescriptor.js)
+===
+
+|**[View Source](../blob/master/src/descriptors/Geometry/Shapes/SplineThruDescriptor.js)**|
+ ---|

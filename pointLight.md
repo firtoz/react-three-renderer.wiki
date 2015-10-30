@@ -69,4 +69,7 @@
 ### distance
 ``` number ```
 
-> [View Source](../blob/master/src/descriptors/Light/PointLightDescriptor.js)
+===
+
+|**[View Source](../blob/master/src/descriptors/Light/PointLightDescriptor.js)**|
+ ---|

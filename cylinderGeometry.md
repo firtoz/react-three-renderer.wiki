@@ -40,4 +40,7 @@ Creates a [THREE.CylinderGeometry](http://threejs.org/docs/#Reference/Extras.Geo
 
 This component can be added into [&lt;resources/&gt;](resources)! See [[Resource Types]] for more information.
 
-> [View Source](../blob/master/src/descriptors/Geometry/CylinderGeometryDescriptor.js)
+===
+
+|**[View Source](../blob/master/src/descriptors/Geometry/CylinderGeometryDescriptor.js)**|
+ ---|

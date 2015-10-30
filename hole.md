@@ -9,4 +9,7 @@ It creates a path and accepts path actions e.g. [[moveTo]], [[lineTo]].
 ### points
 ``` array of THREE.Vector2 ```
 
-> [View Source](../blob/master/src/descriptors/Geometry/Shapes/HoleDescriptor.js)
+===
+
+|**[View Source](../blob/master/src/descriptors/Geometry/Shapes/HoleDescriptor.js)**|
+ ---|

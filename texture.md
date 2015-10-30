@@ -25,4 +25,7 @@ Creates a [THREE.Texture](http://threejs.org/docs/#Reference/Textures/Texture)
 
 This component can be added into [&lt;resources/&gt;](resources)! See [[Resource Types]] for more information.
 
-> [View Source](../blob/master/src/descriptors/Material/TextureDescriptor.js)
+===
+
+|**[View Source](../blob/master/src/descriptors/Material/TextureDescriptor.js)**|
+ ---|

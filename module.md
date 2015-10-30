@@ -8,4 +8,7 @@
 ### descriptor
 ``` subclass of ReactThreeRenderer.Module ``` *``` required ```*: A class that extends ReactThreeRenderer.Module
 
-> [View Source](../blob/master/src/descriptors/ModuleDescriptor.js)
+===
+
+|**[View Source](../blob/master/src/descriptors/ModuleDescriptor.js)**|
+ ---|

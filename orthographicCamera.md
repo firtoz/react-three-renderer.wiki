@@ -56,4 +56,7 @@ Creates a [THREE.OrthographicCamera](http://threejs.org/docs/#Reference/Cameras/
 ### far
 ``` number ```
 
-> [View Source](../blob/master/src/descriptors/Object/Camera/OrthographicCameraDescriptor.js)
+===
+
+|**[View Source](../blob/master/src/descriptors/Object/Camera/OrthographicCameraDescriptor.js)**|
+ ---|

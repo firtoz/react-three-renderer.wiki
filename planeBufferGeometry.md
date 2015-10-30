@@ -28,4 +28,7 @@ Creates a [THREE.PlaneBufferGeometry](http://threejs.org/docs/#Reference/Extras.
 
 This component can be added into [&lt;resources/&gt;](resources)! See [[Resource Types]] for more information.
 
-> [View Source](../blob/master/src/descriptors/Geometry/PlaneBufferGeometryDescriptor.js)
+===
+
+|**[View Source](../blob/master/src/descriptors/Geometry/PlaneBufferGeometryDescriptor.js)**|
+ ---|

@@ -34,4 +34,7 @@ Creates a [THREE.RingGeometry](http://threejs.org/docs/#Reference/Extras.Geometr
 
 This component can be added into [&lt;resources/&gt;](resources)! See [[Resource Types]] for more information.
 
-> [View Source](../blob/master/src/descriptors/Geometry/RingGeometryDescriptor.js)
+===
+
+|**[View Source](../blob/master/src/descriptors/Geometry/RingGeometryDescriptor.js)**|
+ ---|

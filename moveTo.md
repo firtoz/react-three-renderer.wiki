@@ -11,4 +11,7 @@ Calls [THREE.Path#moveTo](http://threejs.org/docs/#Reference/Extras.Core/Path.mo
 ### y
 ``` number ``` *``` required ```*
 
-> [View Source](../blob/master/src/descriptors/Geometry/Shapes/MoveToDescriptor.js)
+===
+
+|**[View Source](../blob/master/src/descriptors/Geometry/Shapes/MoveToDescriptor.js)**|
+ ---|

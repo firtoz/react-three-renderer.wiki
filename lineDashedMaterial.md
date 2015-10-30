@@ -55,4 +55,7 @@ Creates a [THREE.LineDashedMaterial](http://threejs.org/docs/#Reference/Material
 
 This component can be added into [&lt;resources/&gt;](resources)! See [[Resource Types]] for more information.
 
-> [View Source](../blob/master/src/descriptors/Material/LineDashedMaterialDescriptor.js)
+===
+
+|**[View Source](../blob/master/src/descriptors/Material/LineDashedMaterialDescriptor.js)**|
+ ---|

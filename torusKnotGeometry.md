@@ -37,4 +37,7 @@ Creates a [THREE.TorusKnotGeometry](http://threejs.org/docs/#Reference/Extras.Ge
 
 This component can be added into [&lt;resources/&gt;](resources)! See [[Resource Types]] for more information.
 
-> [View Source](../blob/master/src/descriptors/Geometry/TorusKnotGeometryDescriptor.js)
+===
+
+|**[View Source](../blob/master/src/descriptors/Geometry/TorusKnotGeometryDescriptor.js)**|
+ ---|

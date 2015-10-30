@@ -38,4 +38,7 @@ Creates a [THREE.Line](http://threejs.org/docs/#Reference/Objects/Line)
 ### name
 ``` string ```
 
-> [View Source](../blob/master/src/descriptors/Object/LineDescriptor.js)
+===
+
+|**[View Source](../blob/master/src/descriptors/Object/LineDescriptor.js)**|
+ ---|

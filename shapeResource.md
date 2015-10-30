@@ -8,4 +8,7 @@ Reference to a shape resource
 ### resourceId
 ``` string ``` *``` required ```*
 
-> [View Source](../blob/master/src/descriptors/Resource/ShapeResourceDescriptor.js)
+===
+
+|**[View Source](../blob/master/src/descriptors/Resource/ShapeResourceDescriptor.js)**|
+ ---|

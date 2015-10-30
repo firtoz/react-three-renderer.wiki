@@ -43,4 +43,7 @@ Creates a [THREE.PointsMaterial](http://threejs.org/docs/#Reference/Materials/Po
 
 This component can be added into [&lt;resources/&gt;](resources)! See [[Resource Types]] for more information.
 
-> [View Source](../blob/master/src/descriptors/Material/PointsMaterialDescriptor.js)
+===
+
+|**[View Source](../blob/master/src/descriptors/Material/PointsMaterialDescriptor.js)**|
+ ---|

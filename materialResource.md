@@ -8,4 +8,7 @@ Reference to a material resource
 ### resourceId
 ``` string ``` *``` required ```*
 
-> [View Source](../blob/master/src/descriptors/Resource/MaterialResourceDescriptor.js)
+===
+
+|**[View Source](../blob/master/src/descriptors/Resource/MaterialResourceDescriptor.js)**|
+ ---|

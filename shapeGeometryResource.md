@@ -14,4 +14,7 @@ Reference to a material created from a shape resource
 ### divisions
 ``` number ```
 
-> [View Source](../blob/master/src/descriptors/Resource/ShapeGeometryResourceDescriptor.js)
+===
+
+|**[View Source](../blob/master/src/descriptors/Resource/ShapeGeometryResourceDescriptor.js)**|
+ ---|

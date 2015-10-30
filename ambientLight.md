@@ -62,4 +62,7 @@ Creates a [THREE.AmbientLight]()
 ### color
 ``` one of types [THREE.Color, number, string] ```
 
-> [View Source](../blob/master/src/descriptors/Light/AmbientLightDescriptor.js)
+===
+
+|**[View Source](../blob/master/src/descriptors/Light/AmbientLightDescriptor.js)**|
+ ---|

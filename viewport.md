@@ -25,4 +25,7 @@ not set, then the scene will be rendered into the viewports.
 ### cameraName
 ``` string ``` *``` required ```*: The name of the camera to render
 
-> [View Source](../blob/master/src/descriptors/ViewportDescriptor.js)
+===
+
+|**[View Source](../blob/master/src/descriptors/ViewportDescriptor.js)**|
+ ---|

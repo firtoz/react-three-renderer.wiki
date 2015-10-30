@@ -4,6 +4,5 @@
 
 ## Resources
 * [[Usage]]
-* [React3](Entry-Point) = ` require('react-three-renderer') `
-* [[Internal Components]]
+* [[API Reference]]
 * [Examples](https://toxicfork.github.com/react-three-renderer-example/)

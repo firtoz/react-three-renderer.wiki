@@ -4,7 +4,7 @@
 
 ## Categories
 
-* [React3](Entry-Point):  ` require('react-three-renderer') ` 
+* [React3](Entry-Point):  ` require('react-three-renderer') ` - Module Entry Point
 * [[Internal Components]]:
   * [[Views]]:
     * [[viewport]]: See [THREE.WebGLRenderer.setViewport](http://threejs.org/docs/#Reference/Renderers/WebGLRenderer.setViewport)

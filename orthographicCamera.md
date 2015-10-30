@@ -18,7 +18,9 @@ Creates a [THREE.OrthographicCamera](http://threejs.org/docs/#Reference/Cameras/
 ``` number ``` *``` required ```*
 
 ### name
-``` string ```: Name for the 3D Object.
+``` string ```: The [name]() property of the camera.
+
+This gets used by [&lt;react3/&gt;](react3), [&lt;viewport/&gt;](viewport), or [&lt;cameraHelper&gt;](cameraHelper).
 
 ### position
 ``` THREE.Vector3 ```: The position of the 3D object relative to the parent.

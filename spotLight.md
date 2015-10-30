@@ -21,7 +21,9 @@ Creates a [THREE.SpotLight](http://threejs.org/docs/#Reference/Lights/SpotLight)
 ``` THREE.Vector3 ```: The scale of the 3D object relative to the parent.
 
 ### lookAt
-``` THREE.Vector3 ```: The target position for the 3D object to look at. This calls [THREE.Object3D#lookAt]() every time the value changes or the position of the object changes.
+``` THREE.Vector3 ```: The target position for the 3D object to look at.
+
+This calls [THREE.Object3D#lookAt]() every time the value changes or the position of the object changes.
 
 ### frustumCulled
 ``` bool ```: Whether the 3D object will be culled by the camera frustum or not.
@@ -44,7 +46,7 @@ Creates a [THREE.SpotLight](http://threejs.org/docs/#Reference/Lights/SpotLight)
 > **WARNING**: If you use the same material for multiple objects and some of them receive shadows and some do not, it may cause adverse side effects. In that case, it is recommended to use different materials.
 
 ### updatesRefreshAllMaterials
-``` bool ```: Acknowledges and silences the warning message below.
+``` bool ```: Acknowledges and silences the remount warning message.
 
 It is expensive to add or remove lights from the scene, because all materials need to be refreshed to take the new number of lights into account.
 Additionally, toggling `castShadow` on a light will trigger a material refresh as well.

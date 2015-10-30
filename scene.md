@@ -39,7 +39,7 @@ Creates a [THREE.Scene](http://threejs.org/docs/#Reference/Scenes/Scene)
 ``` bool ```
 
 ### fog
-``` THREE.Fog ```
+``` THREE.Fog ```: The [fog]() variable for the scene.
 
 ===
 

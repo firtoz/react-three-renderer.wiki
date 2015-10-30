@@ -31,4 +31,7 @@ You are encouraged to use [refs](https://facebook.github.io/react/docs/more-abou
 ### React3.eventDispatcher
 **Advanced usage**. Used to dispatch events. Undocumented for now.
 
-> [View Source](../blob/master/src/React3.js)
+===
+
+|**[View Source](../blob/master/src/React3.js)**|
+ ---|

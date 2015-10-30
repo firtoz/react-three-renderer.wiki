@@ -1,6 +1,6 @@
-> [Wiki](Home) ▸ **Entry Point**
+> [Wiki](Home) ▸ **React3**
 
-# Entry Point (React3)
+# React3
 
 ```js
 import React3 from 'react-three-renderer';
@@ -17,6 +17,7 @@ Every frame it re-renders the whole scene.
 The attributes are passed on to the react3 internal component so that it can configure the renderer.
 
 ## Attributes
+
 ### context
 ``` one of [2d, 3d] ``` *``` required ```*: The rendering context.
 
@@ -86,12 +87,13 @@ Preferred value: window.devicePixelRatio.
 
 > **WARNING**: This recreates the whole canvas.
 
-
 ## Additional Attributes:
+
 ### canvasStyle
 ``` any ``` The style properties to be passed onto the canvas.
 
-## Static functions
+## Static functions:
+
 ### React3.findTHREEObject
 Similar to [ReactDOM.findDOMNode](https://facebook.github.io/react/docs/top-level-api.html#reactdom.finddomnode).
 

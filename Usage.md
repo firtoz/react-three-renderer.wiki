@@ -55,6 +55,6 @@ class Simple extends React.Component {
 ReactDOM.render(<Simple/>, document.body);
 ```
 
-The React3 component creates a dom and starts rendering a THREE.js scene into it every frame.
+The React3 component creates a canvas and starts rendering a THREE.js scene into it every frame.
 
 For more information, see [React3](Entry-Point).

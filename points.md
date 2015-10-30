@@ -8,6 +8,12 @@ Creates a [THREE.Points](http://threejs.org/docs/#Reference/Objects/Points)
 ### name
 ``` string ```
 
+### position
+``` THREE.Vector3 ```
+
+### rotation
+``` THREE.Euler ```
+
 ### quaternion
 ``` THREE.Quaternion ```
 
@@ -31,12 +37,6 @@ Creates a [THREE.Points](http://threejs.org/docs/#Reference/Objects/Points)
 
 ### receiveShadow
 ``` bool ```
-
-### position
-``` THREE.Vector3 ```
-
-### rotation
-``` THREE.Euler ```
 
 ===
 

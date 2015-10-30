@@ -8,6 +8,12 @@ Creates a [THREE.PerspectiveCamera](http://threejs.org/docs/#Reference/Cameras/P
 ### name
 ``` string ```
 
+### position
+``` THREE.Vector3 ```
+
+### rotation
+``` THREE.Euler ```
+
 ### quaternion
 ``` THREE.Quaternion ```
 
@@ -31,12 +37,6 @@ Creates a [THREE.PerspectiveCamera](http://threejs.org/docs/#Reference/Cameras/P
 
 ### receiveShadow
 ``` bool ```
-
-### position
-``` THREE.Vector3 ```
-
-### rotation
-``` THREE.Euler ```
 
 ### fov
 ``` number ```

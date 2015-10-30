@@ -11,6 +11,12 @@ Creates a [THREE.CubeCamera](http://threejs.org/docs/#Reference/Cameras/CubeCame
 ### name
 ``` string ```
 
+### position
+``` THREE.Vector3 ```
+
+### rotation
+``` THREE.Euler ```
+
 ### quaternion
 ``` THREE.Quaternion ```
 
@@ -34,12 +40,6 @@ Creates a [THREE.CubeCamera](http://threejs.org/docs/#Reference/Cameras/CubeCame
 
 ### receiveShadow
 ``` bool ```
-
-### position
-``` THREE.Vector3 ```
-
-### rotation
-``` THREE.Euler ```
 
 ### near
 ``` number ```

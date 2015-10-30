@@ -8,6 +8,12 @@ Creates a [THREE.ArrowHelper](http://threejs.org/docs/#Reference/Extras.Helpers/
 ### name
 ``` string ```
 
+### position
+``` THREE.Vector3 ```
+
+### rotation
+``` THREE.Euler ```
+
 ### quaternion
 ``` THREE.Quaternion ```
 
@@ -31,12 +37,6 @@ Creates a [THREE.ArrowHelper](http://threejs.org/docs/#Reference/Extras.Helpers/
 
 ### receiveShadow
 ``` bool ```
-
-### position
-``` THREE.Vector3 ```
-
-### rotation
-``` THREE.Euler ```
 
 ### dir
 ``` THREE.Vector3 ```

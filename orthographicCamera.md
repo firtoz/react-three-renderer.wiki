@@ -20,6 +20,12 @@ Creates a [THREE.OrthographicCamera](http://threejs.org/docs/#Reference/Cameras/
 ### name
 ``` string ```
 
+### position
+``` THREE.Vector3 ```
+
+### rotation
+``` THREE.Euler ```
+
 ### quaternion
 ``` THREE.Quaternion ```
 
@@ -43,12 +49,6 @@ Creates a [THREE.OrthographicCamera](http://threejs.org/docs/#Reference/Cameras/
 
 ### receiveShadow
 ``` bool ```
-
-### position
-``` THREE.Vector3 ```
-
-### rotation
-``` THREE.Euler ```
 
 ### near
 ``` number ```

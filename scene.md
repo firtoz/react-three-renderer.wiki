@@ -8,6 +8,12 @@ Creates a [THREE.Scene](http://threejs.org/docs/#Reference/Scenes/Scene)
 ### name
 ``` string ```
 
+### position
+``` THREE.Vector3 ```
+
+### rotation
+``` THREE.Euler ```
+
 ### quaternion
 ``` THREE.Quaternion ```
 
@@ -31,12 +37,6 @@ Creates a [THREE.Scene](http://threejs.org/docs/#Reference/Scenes/Scene)
 
 ### receiveShadow
 ``` bool ```
-
-### position
-``` THREE.Vector3 ```
-
-### rotation
-``` THREE.Euler ```
 
 ### fog
 ``` THREE.Fog ```

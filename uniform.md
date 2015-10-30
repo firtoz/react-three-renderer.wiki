@@ -1,8 +1,10 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Materials]] ▸ [[shaderMaterial]] ▸ **uniform**
+> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Materials]] ▸ [[shaderMaterial]] ▸ [[uniforms]] ▸ **uniform**
 
 # uniform
 
-A single uniform value for a shader material
+A single uniform value for a shader material.
+
+See [THREE.ShaderMaterial](http://threejs.org/docs/#Reference/Materials/ShaderMaterial).
 
 ## Attributes
 ### type

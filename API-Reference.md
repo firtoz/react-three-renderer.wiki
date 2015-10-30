@@ -2,7 +2,7 @@
 
 # API Reference
 
-## Categories
+## Contents
 
 * [React3](Entry-Point):  ` require('react-three-renderer') ` - Module Entry Point
 * [[Internal Components]]:
@@ -64,8 +64,8 @@
     * [[lineDashedMaterial]]: Creates a [THREE.LineDashedMaterial](http://threejs.org/docs/#Reference/Materials/LineDashedMaterial)
     * [[spriteMaterial]]: Creates a [THREE.SpriteMaterial](http://threejs.org/docs/#Reference/Materials/SpriteMaterial)
     * [[shaderMaterial]]: Creates a [THREE.ShaderMaterial](http://threejs.org/docs/#Reference/Materials/ShaderMaterial)
-      * [[uniforms]]: A container for uniforms. Controls the `uniforms` property for a ShaderMaterial
-      * [[uniform]]: A single uniform value for a shader material
+      * [[uniforms]]: A container for uniforms. Controls the [uniforms](http://threejs.org/docs/#Reference/Materials/ShaderMaterial.uniforms) property for a ShaderMaterial
+        * [[uniform]]: A single uniform value for a shader material.
     * TODO:
       * Material
       * MeshFaceMaterial

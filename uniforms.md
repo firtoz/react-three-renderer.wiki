@@ -2,7 +2,12 @@
 
 # uniforms
 
-A container for uniforms. Controls the `uniforms` property for a ShaderMaterial
+A container for uniforms. Controls the [uniforms](http://threejs.org/docs/#Reference/Materials/ShaderMaterial.uniforms) property for a ShaderMaterial
+
+See [THREE.ShaderMaterial](http://threejs.org/docs/#Reference/Materials/ShaderMaterial).
+
+## Children:
+  * [[uniform]]: A single uniform value for a shader material.
 
 ===
 

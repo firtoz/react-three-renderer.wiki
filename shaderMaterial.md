@@ -39,8 +39,7 @@ Creates a [THREE.ShaderMaterial](http://threejs.org/docs/#Reference/Materials/Sh
 ``` string ```
 
 ## Children:
-  * [[uniforms]]: A container for uniforms. Controls the `uniforms` property for a ShaderMaterial
-  * [[uniform]]: A single uniform value for a shader material
+  * [[uniforms]]: A container for uniforms. Controls the [uniforms](http://threejs.org/docs/#Reference/Materials/ShaderMaterial.uniforms) property for a ShaderMaterial
 
 This component can be added into [&lt;resources/&gt;](resources)! See [[Resource Types]] for more information.
 

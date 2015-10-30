@@ -8,7 +8,7 @@ import React3 from 'react-three-renderer';
 
 React3 is a regular React Component that places a canvas on the page.
 
-When React3 is mounted, an instance of React3Renderer is used to render a [&lt;react3&gt;](react3) internal component into the canvas.
+When React3 is mounted, an instance of [[React3Renderer]] is used to render a [&lt;react3&gt;](react3) internal component into the canvas.
 
 The react3 internal component repeatedly requests animation frames from the browser.
 

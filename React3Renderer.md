@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Advanced]] ▸ **React3Renderer**
+> [Wiki](Home) ▸ **React3Renderer**
 
 # React3Renderer
 

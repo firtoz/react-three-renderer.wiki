@@ -4,6 +4,8 @@
 
 Creates a THREE.Group
 
+This is identical to a [object3d], except it calls THREE.Group instead.
+
 ## Attributes
 ### name
 ``` string ```: Name for the 3D Object.
@@ -23,7 +25,7 @@ Creates a THREE.Group
 ### lookAt
 ``` THREE.Vector3 ```: The target position for the 3D object to look at.
 
-This calls [THREE.Object3D#lookAt]() every time the value changes or the position of the object changes.
+This calls [THREE.Object3D#lookAt](http://threejs.org/docs/#Reference/Core/Object3D.lookAt) every time the value changes or the position of the object changes.
 
 ### frustumCulled
 ``` bool ```: Whether the 3D object will be culled by the camera frustum or not.

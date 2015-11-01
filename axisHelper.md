@@ -4,6 +4,10 @@
 
 Creates a [THREE.AxisHelper](http://threejs.org/docs/#Reference/Extras.Helpers/AxisHelper)
 
+An axis object to visualize the the 3 axes in a simple way.
+
+The X axis is red. The Y axis is green. The Z axis is blue.
+
 ## Attributes
 ### name
 ``` string ```: Name for the 3D Object.
@@ -23,7 +27,7 @@ Creates a [THREE.AxisHelper](http://threejs.org/docs/#Reference/Extras.Helpers/A
 ### lookAt
 ``` THREE.Vector3 ```: The target position for the 3D object to look at.
 
-This calls [THREE.Object3D#lookAt]() every time the value changes or the position of the object changes.
+This calls [THREE.Object3D#lookAt](http://threejs.org/docs/#Reference/Core/Object3D.lookAt) every time the value changes or the position of the object changes.
 
 ### frustumCulled
 ``` bool ```: Whether the 3D object will be culled by the camera frustum or not.
@@ -44,7 +48,7 @@ This calls [THREE.Object3D#lookAt]() every time the value changes or the positio
 > **WARNING**: If you use the same material for multiple objects and some of them receive shadows and some do not, it may cause adverse side effects. In that case, it is recommended to use different materials.
 
 ### size
-``` number ```
+``` number ```: Define the size of the line representing the axes.
 
 ===
 

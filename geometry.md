@@ -6,22 +6,30 @@ Creates a [THREE.Geometry](http://threejs.org/docs/#Reference/Extras.Geometries/
 
 ## Attributes
 ### vertices
-``` array of THREE.Vector3 ``` *``` required ```*
+``` array of THREE.Vector3 ``` *``` required ```*: See [THREE.Geometry#vertices](http://threejs.org/docs/#Reference/Core/Geometry.vertices).
 
 ### dynamic
-``` bool ```
+``` bool ```: See [THREE.Geometry#dynamic](http://threejs.org/docs/#Reference/Core/Geometry.dynamic).
+
+Set to true if attribute buffers will need to change in runtime (using "dirty" flags).
+
+Unless set to true internal typed arrays corresponding to buffers will be deleted once sent to GPU.
+
+Defaults to true.
 
 ### name
-``` string ```
+``` string ```: Name for this geometry.
+
+Default is an empty string.
 
 ### colors
-``` array of THREE.Color ```
+``` array of THREE.Color ```: See [THREE.Geometry#colors](http://threejs.org/docs/#Reference/Core/Geometry.colors).
 
 ### faces
-``` array of THREE.Face3 ```
+``` array of THREE.Face3 ```: See [THREE.Geometry#faces](http://threejs.org/docs/#Reference/Core/Geometry.faces).
 
 ### resourceId
-``` string ```
+``` string ```: The resource id of this object, only used if it is placed into [[resources]].
 
 This component can be added into [&lt;resources/&gt;](resources)! See [[Resource Types]] for more information.
 

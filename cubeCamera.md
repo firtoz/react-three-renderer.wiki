@@ -9,7 +9,7 @@ Creates a [THREE.CubeCamera](http://threejs.org/docs/#Reference/Cameras/CubeCame
 ``` number ``` *``` required ```*
 
 ### name
-``` string ```: The [name]() property of the camera.
+``` string ```: The [name](http://threejs.org/docs/#Reference/Core/Object3D.name) property of the camera.
 
 This gets used by [&lt;react3/&gt;](react3), [&lt;viewport/&gt;](viewport), or [&lt;cameraHelper&gt;](cameraHelper).
 
@@ -28,7 +28,7 @@ This gets used by [&lt;react3/&gt;](react3), [&lt;viewport/&gt;](viewport), or [
 ### lookAt
 ``` THREE.Vector3 ```: The target position for the 3D object to look at.
 
-This calls [THREE.Object3D#lookAt]() every time the value changes or the position of the object changes.
+This calls [THREE.Object3D#lookAt](http://threejs.org/docs/#Reference/Core/Object3D.lookAt) every time the value changes or the position of the object changes.
 
 ### frustumCulled
 ``` bool ```: Whether the 3D object will be culled by the camera frustum or not.
@@ -49,10 +49,10 @@ This calls [THREE.Object3D#lookAt]() every time the value changes or the positio
 > **WARNING**: If you use the same material for multiple objects and some of them receive shadows and some do not, it may cause adverse side effects. In that case, it is recommended to use different materials.
 
 ### near
-``` number ```: The [near]() property of the cube camera.
+``` number ```: The near clipping distance.
 
 ### far
-``` number ```: The [far]() property of the cube camera.
+``` number ```: The far clipping distance.
 
 ===
 

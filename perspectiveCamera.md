@@ -4,9 +4,11 @@
 
 Creates a [THREE.PerspectiveCamera](http://threejs.org/docs/#Reference/Cameras/PerspectiveCamera)
 
+Camera with perspective projection.
+
 ## Attributes
 ### name
-``` string ```: The [name]() property of the camera.
+``` string ```: The [name](http://threejs.org/docs/#Reference/Core/Object3D.name) property of the camera.
 
 This gets used by [&lt;react3/&gt;](react3), [&lt;viewport/&gt;](viewport), or [&lt;cameraHelper&gt;](cameraHelper).
 
@@ -25,7 +27,7 @@ This gets used by [&lt;react3/&gt;](react3), [&lt;viewport/&gt;](viewport), or [
 ### lookAt
 ``` THREE.Vector3 ```: The target position for the 3D object to look at.
 
-This calls [THREE.Object3D#lookAt]() every time the value changes or the position of the object changes.
+This calls [THREE.Object3D#lookAt](http://threejs.org/docs/#Reference/Core/Object3D.lookAt) every time the value changes or the position of the object changes.
 
 ### frustumCulled
 ``` bool ```: Whether the 3D object will be culled by the camera frustum or not.
@@ -46,16 +48,16 @@ This calls [THREE.Object3D#lookAt]() every time the value changes or the positio
 > **WARNING**: If you use the same material for multiple objects and some of them receive shadows and some do not, it may cause adverse side effects. In that case, it is recommended to use different materials.
 
 ### fov
-``` number ```
+``` number ```: Camera frustum vertical field of view, from bottom to top of view, in degrees.
 
 ### aspect
-``` number ```
+``` number ```: Camera frustum aspect ratio, usually window width divided by window height.
 
 ### near
-``` number ```
+``` number ```: Camera frustum near plane.
 
 ### far
-``` number ```
+``` number ```: Camera frustum far plane.
 
 ===
 

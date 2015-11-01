@@ -18,7 +18,7 @@ Creates a [THREE.OrthographicCamera](http://threejs.org/docs/#Reference/Cameras/
 ``` number ``` *``` required ```*
 
 ### name
-``` string ```: The [name]() property of the camera.
+``` string ```: The [name](http://threejs.org/docs/#Reference/Core/Object3D.name) property of the camera.
 
 This gets used by [&lt;react3/&gt;](react3), [&lt;viewport/&gt;](viewport), or [&lt;cameraHelper&gt;](cameraHelper).
 
@@ -37,7 +37,7 @@ This gets used by [&lt;react3/&gt;](react3), [&lt;viewport/&gt;](viewport), or [
 ### lookAt
 ``` THREE.Vector3 ```: The target position for the 3D object to look at.
 
-This calls [THREE.Object3D#lookAt]() every time the value changes or the position of the object changes.
+This calls [THREE.Object3D#lookAt](http://threejs.org/docs/#Reference/Core/Object3D.lookAt) every time the value changes or the position of the object changes.
 
 ### frustumCulled
 ``` bool ```: Whether the 3D object will be culled by the camera frustum or not.

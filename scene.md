@@ -23,7 +23,7 @@ Creates a [THREE.Scene](http://threejs.org/docs/#Reference/Scenes/Scene)
 ### lookAt
 ``` THREE.Vector3 ```: The target position for the 3D object to look at.
 
-This calls [THREE.Object3D#lookAt]() every time the value changes or the position of the object changes.
+This calls [THREE.Object3D#lookAt](http://threejs.org/docs/#Reference/Core/Object3D.lookAt) every time the value changes or the position of the object changes.
 
 ### frustumCulled
 ``` bool ```: Whether the 3D object will be culled by the camera frustum or not.
@@ -44,7 +44,7 @@ This calls [THREE.Object3D#lookAt]() every time the value changes or the positio
 > **WARNING**: If you use the same material for multiple objects and some of them receive shadows and some do not, it may cause adverse side effects. In that case, it is recommended to use different materials.
 
 ### fog
-``` THREE.Fog ```: The [fog]() variable for the scene.
+``` THREE.Fog ```: The [fog](http://threejs.org/docs/#Reference/Scenes/Scene.fog) variable for the scene.
 
 ===
 

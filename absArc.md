@@ -2,26 +2,28 @@
 
 # absArc
 
-Calls [THREE.Path#absArc](http://threejs.org/docs/#Reference/Extras.Core/Path.absArc) on the parent shape
+Calls [THREE.Path#absArc](http://threejs.org/docs/#Reference/Extras.Core/Path.absarc) on the parent shape
 
 ## Attributes
 ### x
-``` number ``` *``` required ```*
+``` number ``` *``` required ```*: The absolute center x of the arc
 
 ### y
-``` number ``` *``` required ```*
+``` number ``` *``` required ```*: The absolute center y of the arc
 
 ### radius
-``` number ``` *``` required ```*
+``` number ``` *``` required ```*: The radius of the arc
 
 ### startAngle
-``` number ``` *``` required ```*
+``` number ``` *``` required ```*: The start angle in radians
 
 ### endAngle
-``` number ``` *``` required ```*
+``` number ``` *``` required ```*: The end angle in radians
 
 ### clockwise
-``` bool ``` *``` required ```*
+``` bool ``` *``` required ```*: Sweep the arc clockwise.
+
+Defaults to false
 
 ===
 

@@ -2,11 +2,11 @@
 
 # geometryResource
 
-Reference to a geometry resource
+Reference to a geometry resource.
 
 ## Attributes
 ### resourceId
-``` string ``` *``` required ```*
+``` string ``` *``` required ```*: The resourceId for the [geometry](Geometries).
 
 ===
 

@@ -109,8 +109,8 @@
       * [[lineTo]]: Calls [THREE.Path#lineTo](http://threejs.org/docs/#Reference/Extras.Core/Path.lineTo) on the parent shape
       * [[bezierCurveTo]]: Calls [THREE.Path#bezierCurveTo](http://threejs.org/docs/#Reference/Extras.Core/Path.bezierCurveTo) on the parent shape
       * [[quadraticCurveTo]]: Calls [THREE.Path#quadraticCurveTo](http://threejs.org/docs/#Reference/Extras.Core/Path.quadraticCurveTo) on the parent shape
-      * [[absArc]]: Calls [THREE.Path#absArc](http://threejs.org/docs/#Reference/Extras.Core/Path.absArc) on the parent shape
-      * [[absEllipse]]: Calls [THREE.Path#absEllipse](http://threejs.org/docs/#Reference/Extras.Core/Path.absEllipse) on the parent shape
+      * [[absArc]]: Calls [THREE.Path#absArc](http://threejs.org/docs/#Reference/Extras.Core/Path.absarc) on the parent shape
+      * [[absEllipse]]: Calls [THREE.Path#absEllipse](http://threejs.org/docs/#Reference/Extras.Core/Path.absellipse) on the parent shape
       * [[splineThru]]: Calls [THREE.Path#splineThru](http://threejs.org/docs/#Reference/Extras.Core/Path.splineThru) on the parent shape
       * [[hole]]: Adds a hole into a parent shape, see [THREE.Shape#holes](http://threejs.org/docs/#Reference/Extras.Core/Shape.holes)
     * TODO:
@@ -122,7 +122,7 @@
     * [[resources]]: Resource Container
     * [[materialResource]]: Reference to a material resource
     * [[textureResource]]: Reference to a texture resource
-    * [[geometryResource]]: Reference to a geometry resource
+    * [[geometryResource]]: Reference to a geometry resource.
     * [[shapeResource]]: Reference to a shape resource
     * [[shapeGeometryResource]]: Reference to a material created from a shape resource
   * [[Advanced]]: If you feel like having custom experiences, this one is for you

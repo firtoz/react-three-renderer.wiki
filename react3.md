@@ -4,7 +4,7 @@
 
 See [React3](Entry-Point). Handles renderer and canvas configuration.
 
-Creates a [THREE.WebGLRenderer]().
+Creates a [THREE.WebGLRenderer](http://threejs.org/docs/#Reference/Renderers/WebGLRenderer).
 
 ## Attributes
 ### context

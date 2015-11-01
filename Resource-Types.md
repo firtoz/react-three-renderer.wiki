@@ -47,6 +47,6 @@ Then you can place these components inside:
 * [[resources]]: Resource Container
 * [[materialResource]]: Reference to a material resource
 * [[textureResource]]: Reference to a texture resource
-* [[geometryResource]]: Reference to a geometry resource
+* [[geometryResource]]: Reference to a geometry resource.
 * [[shapeResource]]: Reference to a shape resource
 * [[shapeGeometryResource]]: Reference to a material created from a shape resource

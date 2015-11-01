@@ -31,17 +31,17 @@ This is currently internal usage only. This helps toggling of [antialias](#antia
 ### gammaInput
 ``` bool ```: Controls renderer gamma input.
 
-See [THREE.WebGLRenderer#gammaInput]().
+See [THREE.WebGLRenderer#gammaInput](http://threejs.org/docs/#Reference/Renderers/WebGLRenderer.gammaInput).
 
 ### gammaOutput
 ``` bool ```: Controls renderer gamma output.
 
-See [THREE.WebGLRenderer#gammaOutput]().
+See [THREE.WebGLRenderer#gammaOutput](http://threejs.org/docs/#Reference/Renderers/WebGLRenderer.gammaOutput).
 
 ### sortObjects
 ``` bool ```: Controls renderer object sorting.
 
-See [THREE.WebGLRenderer#sortObjects]().
+See [THREE.WebGLRenderer#sortObjects](http://threejs.org/docs/#Reference/Renderers/WebGLRenderer.sortObjects).
 
 ### mainCamera
 ``` string ```: The name of the camera to render into the canvas.
@@ -56,23 +56,33 @@ If this value is not set, the scene can be rendered into the [&lt;viewport/&gt;]
 ### clearColor
 ``` one of types [THREE.Color, number, string] ```: The clear color of the renderer.
 
+See [THREE.WebGLRenderer#clearColor](http://threejs.org/docs/#Reference/Renderers/WebGLRenderer.clearColor).
+
 ### shadowMapEnabled
 ``` bool ```: Toggles shadowMap usage.
+
+See [THREE.WebGLRenderer#shadowMapEnabled](http://threejs.org/docs/#Reference/Renderers/WebGLRenderer.shadowMapEnabled).
 
 > **WARNING**: Updating this value will force all materials to refresh.
 
 ### shadowMapType
 ``` one of [THREE.BasicShadowMap, THREE.PCFShadowMap, THREE.PCFSoftShadowMap] ```: Controls the shadowMap type.
 
+See [THREE.WebGLRenderer#shadowMapType](http://threejs.org/docs/#Reference/Renderers/WebGLRenderer.shadowMapType).
+
 > **WARNING**: Updating this value will force all materials to refresh.
 
 ### shadowMapCullFace
 ``` one of [THREE.CullFaceNone, THREE.CullFaceBack, THREE.CullFaceFront, THREE.CullFaceFrontBack] ```: Controls shadowMap face culling.
 
+See [THREE.WebGLRenderer#shadowMapCullFace](http://threejs.org/docs/#Reference/Renderers/WebGLRenderer.shadowMapCullFace).
+
 > **WARNING**: Updating this value will force all materials to refresh.
 
 ### shadowMapDebug
 ``` bool ```: Toggles shadowMap debugging.
+
+See [THREE.WebGLRenderer#shadowMapDebug](http://threejs.org/docs/#Reference/Renderers/WebGLRenderer.shadowMapDebug).
 
 > **WARNING**: Updating this value will force all materials to refresh.
 
@@ -83,6 +93,8 @@ Preferred value: window.devicePixelRatio.
 
 ### antialias
 ``` one of types [bool, number] ```: Toggles anti-aliasing of the renderer.
+
+See [THREE.WebGLRenderer#antialias](http://threejs.org/docs/#Reference/Renderers/WebGLRenderer.antialias).
 
 > **WARNING**: This recreates the whole canvas.
 

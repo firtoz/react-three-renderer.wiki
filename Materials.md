@@ -18,6 +18,7 @@
 * TODO:
   * Material
   * MeshFaceMaterial
+  * MultiMaterial
   * RawShaderMaterial
   * SpriteCanvasMaterial
   * SpriteMaterial

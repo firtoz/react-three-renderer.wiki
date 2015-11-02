@@ -85,6 +85,7 @@ class SomeClass extends React.Component{
   * TODO:
     * Material
     * MeshFaceMaterial
+    * MultiMaterial
     * RawShaderMaterial
     * SpriteCanvasMaterial
     * SpriteMaterial

@@ -14,6 +14,12 @@ Creates a [THREE.SphereGeometry](http://threejs.org/docs/#Reference/Extras.Geome
 ### radius
 ``` number ```
 
+### widthSegments
+``` number ```
+
+### heightSegments
+``` number ```
+
 ### phiStart
 ``` number ```
 
@@ -24,12 +30,6 @@ Creates a [THREE.SphereGeometry](http://threejs.org/docs/#Reference/Extras.Geome
 ``` number ```
 
 ### thetaLength
-``` number ```
-
-### widthSegments
-``` number ```
-
-### heightSegments
 ``` number ```
 
 ### resourceId

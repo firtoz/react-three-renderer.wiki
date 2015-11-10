@@ -12,11 +12,6 @@ Creates a [THREE.WebGLRenderer](http://threejs.org/docs/#Reference/Renderers/Web
 
 Currently only '3d' is supported.
 
-### canvas
-``` HTMLCanvasElement ``` *``` required ```*: The canvas to render into.
-
-Internal usage only.
-
 ### onRecreateCanvas
 ``` function ``` *``` required ```*: This callback gets called every time the canvas is recreated.
 

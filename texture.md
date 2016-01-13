@@ -20,6 +20,18 @@ Creates a [THREE.Texture](http://threejs.org/docs/#Reference/Textures/Texture)
 ### anisotropy
 ``` number ```
 
+### crossOrigin
+``` string ```: Sets the [crossOrigin property of the TextureLoader](http://threejs.org/docs/#Reference/Loaders/TextureLoader.crossOrigin).
+
+### onLoad
+``` function ```: Callback to be called when the texture was loaded.
+
+### onProgress
+``` function ```: Callback to be called while the texture is loading.
+
+### onError
+``` function ```: Callback to be called when the texture was not loaded.
+
 ### resourceId
 ``` string ```
 

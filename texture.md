@@ -6,7 +6,11 @@ Creates a [THREE.Texture](http://threejs.org/docs/#Reference/Textures/Texture)
 
 ## Attributes
 ### url
-``` string ``` *``` required ```*
+``` string ``` *``` required ```*: The URL to load the texture from.
+
+Currently textures can be loaded from URLs only.
+
+Used as the first parameter for [TextureLoader.load](http://threejs.org/docs/#Reference/Loaders/TextureLoader.load)
 
 ### repeat
 ``` THREE.Vector2 ```: Sets the [repeat property of the Texture](http://threejs.org/docs/#Reference/Textures/Texture.repeat).

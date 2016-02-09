@@ -9,7 +9,14 @@ Creates a [THREE.Texture](http://threejs.org/docs/#Reference/Textures/Texture)
 ``` string ``` *``` required ```*
 
 ### repeat
-``` THREE.Vector2 ```
+``` THREE.Vector2 ```: Sets the [repeat property of the Texture](http://threejs.org/docs/#Reference/Textures/Texture.repeat).
+
+Default: `(1, 1)`.
+
+### offset
+``` THREE.Vector2 ```: Sets the [offset property of the Texture](http://threejs.org/docs/#Reference/Textures/Texture.offset).
+
+Default: `(0, 0)`.
 
 ### wrapS
 ``` one of [THREE.RepeatWrapping, THREE.ClampToEdgeWrapping, THREE.MirroredRepeatWrapping] ```

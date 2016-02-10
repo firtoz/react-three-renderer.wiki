@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ **Usage**
+> [Wiki](Home) » **Usage**
 
 # Usage
 

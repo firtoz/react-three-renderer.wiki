@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ **Geometries**
+> [Wiki](Home) » [[Internal Components]] » **Geometries**
 
 # Geometries
 

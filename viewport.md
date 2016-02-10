@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Views]] ▸ **viewport**
+> [Wiki](Home) » [[Internal Components]] » [[Views]] » **viewport**
 
 # viewport
 

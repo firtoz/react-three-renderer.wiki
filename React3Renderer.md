@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ **React3Renderer**
+> [Wiki](Home) » **React3Renderer**
 
 # React3Renderer
 

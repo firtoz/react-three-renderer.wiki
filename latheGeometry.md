@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Geometries]] ▸ **latheGeometry**
+> [Wiki](Home) » [[Internal Components]] » [[Geometries]] » **latheGeometry**
 
 # latheGeometry
 

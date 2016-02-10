@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Objects]] ▸ **Cameras**
+> [Wiki](Home) » [[Internal Components]] » [[Objects]] » **Cameras**
 
 # Cameras
 

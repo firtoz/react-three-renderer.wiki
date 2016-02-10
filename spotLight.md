@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Objects]] ▸ [[Lights]] ▸ **spotLight**
+> [Wiki](Home) » [[Internal Components]] » [[Objects]] » [[Lights]] » **spotLight**
 
 # spotLight
 

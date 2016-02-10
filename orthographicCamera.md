@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Objects]] ▸ [[Cameras]] ▸ **orthographicCamera**
+> [Wiki](Home) » [[Internal Components]] » [[Objects]] » [[Cameras]] » **orthographicCamera**
 
 # orthographicCamera
 

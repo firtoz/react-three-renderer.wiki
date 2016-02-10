@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Objects]] ▸ **group**
+> [Wiki](Home) » [[Internal Components]] » [[Objects]] » **group**
 
 # group
 

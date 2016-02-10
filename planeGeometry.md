@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Geometries]] ▸ **planeGeometry**
+> [Wiki](Home) » [[Internal Components]] » [[Geometries]] » **planeGeometry**
 
 # planeGeometry
 

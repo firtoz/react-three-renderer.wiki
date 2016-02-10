@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Objects]] ▸ [[Lights]] ▸ **directionalLight**
+> [Wiki](Home) » [[Internal Components]] » [[Objects]] » [[Lights]] » **directionalLight**
 
 # directionalLight
 

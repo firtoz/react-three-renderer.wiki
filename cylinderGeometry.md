@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Geometries]] ▸ **cylinderGeometry**
+> [Wiki](Home) » [[Internal Components]] » [[Geometries]] » **cylinderGeometry**
 
 # cylinderGeometry
 

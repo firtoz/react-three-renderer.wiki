@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Geometries]] ▸ **polyhedronGeometry**
+> [Wiki](Home) » [[Internal Components]] » [[Geometries]] » **polyhedronGeometry**
 
 # polyhedronGeometry
 

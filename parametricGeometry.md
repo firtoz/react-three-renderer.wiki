@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Geometries]] ▸ **parametricGeometry**
+> [Wiki](Home) » [[Internal Components]] » [[Geometries]] » **parametricGeometry**
 
 # parametricGeometry
 

@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ **Internal Components**
+> [Wiki](Home) » **Internal Components**
 
 # Internal Components
 

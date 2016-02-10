@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Shapes]] ▸ [[shape]] ▸ **absEllipse**
+> [Wiki](Home) » [[Internal Components]] » [[Shapes]] » [[shape]] » **absEllipse**
 
 # absEllipse
 

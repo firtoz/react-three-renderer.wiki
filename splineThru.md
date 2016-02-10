@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Shapes]] ▸ [[shape]] ▸ **splineThru**
+> [Wiki](Home) » [[Internal Components]] » [[Shapes]] » [[shape]] » **splineThru**
 
 # splineThru
 

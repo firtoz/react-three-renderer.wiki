@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Shapes]] ▸ **shape**
+> [Wiki](Home) » [[Internal Components]] » [[Shapes]] » **shape**
 
 # shape
 

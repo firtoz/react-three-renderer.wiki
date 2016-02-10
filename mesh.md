@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Objects]] ▸ [[Meshes]] ▸ **mesh**
+> [Wiki](Home) » [[Internal Components]] » [[Objects]] » [[Meshes]] » **mesh**
 
 # mesh
 

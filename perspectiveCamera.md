@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Objects]] ▸ [[Cameras]] ▸ **perspectiveCamera**
+> [Wiki](Home) » [[Internal Components]] » [[Objects]] » [[Cameras]] » **perspectiveCamera**
 
 # perspectiveCamera
 

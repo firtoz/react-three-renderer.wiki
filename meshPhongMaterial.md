@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Materials]] ▸ **meshPhongMaterial**
+> [Wiki](Home) » [[Internal Components]] » [[Materials]] » **meshPhongMaterial**
 
 # meshPhongMaterial
 

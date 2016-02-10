@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ **Advanced**
+> [Wiki](Home) » [[Internal Components]] » **Advanced**
 
 # Advanced
 

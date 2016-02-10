@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ **Views**
+> [Wiki](Home) » [[Internal Components]] » **Views**
 
 # Views
 

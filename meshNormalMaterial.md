@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Materials]] ▸ **meshNormalMaterial**
+> [Wiki](Home) » [[Internal Components]] » [[Materials]] » **meshNormalMaterial**
 
 # meshNormalMaterial
 

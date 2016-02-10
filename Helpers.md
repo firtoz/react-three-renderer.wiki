@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Objects]] ▸ **Helpers**
+> [Wiki](Home) » [[Internal Components]] » [[Objects]] » **Helpers**
 
 # Helpers
 

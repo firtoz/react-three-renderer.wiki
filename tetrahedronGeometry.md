@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Geometries]] ▸ **tetrahedronGeometry**
+> [Wiki](Home) » [[Internal Components]] » [[Geometries]] » **tetrahedronGeometry**
 
 # tetrahedronGeometry
 

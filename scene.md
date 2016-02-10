@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Objects]] ▸ **scene**
+> [Wiki](Home) » [[Internal Components]] » [[Objects]] » **scene**
 
 # scene
 

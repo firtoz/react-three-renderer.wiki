@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Materials]] ▸ **spriteMaterial**
+> [Wiki](Home) » [[Internal Components]] » [[Materials]] » **spriteMaterial**
 
 # spriteMaterial
 

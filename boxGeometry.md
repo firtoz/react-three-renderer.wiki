@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Geometries]] ▸ **boxGeometry**
+> [Wiki](Home) » [[Internal Components]] » [[Geometries]] » **boxGeometry**
 
 # boxGeometry
 

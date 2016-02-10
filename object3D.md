@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Objects]] ▸ **object3D**
+> [Wiki](Home) » [[Internal Components]] » [[Objects]] » **object3D**
 
 # object3D
 

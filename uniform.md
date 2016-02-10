@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Materials]] ▸ [[shaderMaterial]] ▸ [[uniforms]] ▸ **uniform**
+> [Wiki](Home) » [[Internal Components]] » [[Materials]] » [[shaderMaterial]] » [[uniforms]] » **uniform**
 
 # uniform
 

@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Objects]] ▸ **Lights**
+> [Wiki](Home) » [[Internal Components]] » [[Objects]] » **Lights**
 
 # Lights
 

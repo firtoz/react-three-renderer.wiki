@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Materials]] ▸ **shaderMaterial**
+> [Wiki](Home) » [[Internal Components]] » [[Materials]] » **shaderMaterial**
 
 # shaderMaterial
 

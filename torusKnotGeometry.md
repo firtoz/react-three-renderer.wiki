@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Geometries]] ▸ **torusKnotGeometry**
+> [Wiki](Home) » [[Internal Components]] » [[Geometries]] » **torusKnotGeometry**
 
 # torusKnotGeometry
 

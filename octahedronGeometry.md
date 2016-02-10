@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Geometries]] ▸ **octahedronGeometry**
+> [Wiki](Home) » [[Internal Components]] » [[Geometries]] » **octahedronGeometry**
 
 # octahedronGeometry
 

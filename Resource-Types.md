@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ **Resource Types**
+> [Wiki](Home) » [[Internal Components]] » **Resource Types**
 
 # Resource Types
 

@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Objects]] ▸ [[Helpers]] ▸ **axisHelper**
+> [Wiki](Home) » [[Internal Components]] » [[Objects]] » [[Helpers]] » **axisHelper**
 
 # axisHelper
 

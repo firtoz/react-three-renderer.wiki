@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Shapes]] ▸ [[shape]] ▸ **moveTo**
+> [Wiki](Home) » [[Internal Components]] » [[Shapes]] » [[shape]] » **moveTo**
 
 # moveTo
 

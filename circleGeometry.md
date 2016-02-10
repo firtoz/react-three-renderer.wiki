@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Geometries]] ▸ **circleGeometry**
+> [Wiki](Home) » [[Internal Components]] » [[Geometries]] » **circleGeometry**
 
 # circleGeometry
 

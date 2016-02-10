@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Geometries]] ▸ **extrudeGeometry**
+> [Wiki](Home) » [[Internal Components]] » [[Geometries]] » **extrudeGeometry**
 
 # extrudeGeometry
 

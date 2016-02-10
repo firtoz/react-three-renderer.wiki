@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ **Objects**
+> [Wiki](Home) » [[Internal Components]] » **Objects**
 
 # Objects
 

@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Resource Types]] ▸ **shapeGeometryResource**
+> [Wiki](Home) » [[Internal Components]] » [[Resource Types]] » **shapeGeometryResource**
 
 # shapeGeometryResource
 

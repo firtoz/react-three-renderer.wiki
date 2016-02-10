@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ **Textures**
+> [Wiki](Home) » [[Internal Components]] » **Textures**
 
 # Textures
 

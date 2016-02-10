@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Resource Types]] ▸ **textureResource**
+> [Wiki](Home) » [[Internal Components]] » [[Resource Types]] » **textureResource**
 
 # textureResource
 

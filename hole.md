@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Internal Components]] ▸ [[Shapes]] ▸ [[shape]] ▸ **hole**
+> [Wiki](Home) » [[Internal Components]] » [[Shapes]] » [[shape]] » **hole**
 
 # hole
 

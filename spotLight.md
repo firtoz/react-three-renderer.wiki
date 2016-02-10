@@ -83,10 +83,14 @@ Example warning message:
 >    <ambientLight key="light"/>
 >  </object3d>
 > ```
->  If you have modified a light's properties e.g. toggled castShadow, the materials need to be rebuilt as well.
->  To acknowledge and remove this message, please add the property '`updatesRefreshAllMaterials`'
->    to `<spotLight/>` inside the `render()` of the component.
->  For more information, visit [https://github.com/mrdoob/threejs/wiki/Updates/](https://github.com/mrdoob/threejs/wiki/Updates/).
+>  If you have modified a light's properties e.g. toggled castShadow,
+ the materials need to be rebuilt as well.
+>  To acknowledge and remove this message, please add the
+ '`updatesRefreshAllMaterials`' property.
+>    to `<spotLight/>` inside the `render()` of
+ the component.
+>  For more information, visit
+ [https://github.com/mrdoob/threejs/wiki/Updates/](https://github.com/mrdoob/threejs/wiki/Updates/).
       
 
 ### shadowBias

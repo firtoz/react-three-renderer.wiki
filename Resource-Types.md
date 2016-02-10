@@ -6,9 +6,11 @@ Allows you to reuse entities, these help save a lot of memory
 
 ## Usage
 
-Place [&lt;resources&gt;&lt;/resources&gt;](resources); anywhere inside [&lt;React3/&gt;](Entry-Point), or any of its children.
+Place [&lt;resources&gt;&lt;/resources&gt;](resources); anywhere inside
+ [&lt;React3/&gt;](Entry-Point), or any of its children.
 
-> The preferred place inside the parent is before any other component, since it's expensive to replace.
+> The preferred place inside the parent is before any other component,
+ since it's expensive to replace.
 
 > If this component is remounted, all of the resources will be recreated.
 

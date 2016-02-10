@@ -112,56 +112,56 @@ Preferred value: window.devicePixelRatio.
 
 See [THREE.WebGLRenderer#precision](http://threejs.org/docs/#Reference/Renderers/WebGLRenderer.precision).
 
-> **WARNING**: This recreates the whole canvas.
+> **WARNING**: Updating this value will re-create the whole canvas, which can be expensive.
 
 ### alpha
 ``` bool ```: Toggles alpha setting of the renderer.
 
 See [THREE.WebGLRenderer#alpha](http://threejs.org/docs/#Reference/Renderers/WebGLRenderer.alpha).
 
-> **WARNING**: This recreates the whole canvas.
+> **WARNING**: Updating this value will re-create the whole canvas, which can be expensive.
 
 ### premultipliedAlpha
 ``` bool ```: Toggles the premultipliedAlpha setting of the renderer.
 
 See [THREE.WebGLRenderer#premultipliedAlpha](http://threejs.org/docs/#Reference/Renderers/WebGLRenderer.premultipliedAlpha).
 
-> **WARNING**: This recreates the whole canvas.
+> **WARNING**: Updating this value will re-create the whole canvas, which can be expensive.
 
 ### antialias
 ``` one of types [bool, number] ```: Toggles anti-aliasing of the renderer.
 
 See [THREE.WebGLRenderer#antialias](http://threejs.org/docs/#Reference/Renderers/WebGLRenderer.antialias).
 
-> **WARNING**: This recreates the whole canvas.
+> **WARNING**: Updating this value will re-create the whole canvas, which can be expensive.
 
 ### stencil
 ``` bool ```: Toggles the stencil property of the renderer.
 
 See [THREE.WebGLRenderer#stencil](http://threejs.org/docs/#Reference/Renderers/WebGLRenderer.stencil).
 
-> **WARNING**: This recreates the whole canvas.
+> **WARNING**: Updating this value will re-create the whole canvas, which can be expensive.
 
 ### preserveDrawingBuffer
 ``` bool ```: Toggles the preserveDrawingBuffer property of the renderer.
 
 See [THREE.WebGLRenderer#preserveDrawingBuffer](http://threejs.org/docs/#Reference/Renderers/WebGLRenderer.preserveDrawingBuffer).
 
-> **WARNING**: This recreates the whole canvas.
+> **WARNING**: Updating this value will re-create the whole canvas, which can be expensive.
 
 ### depth
 ``` bool ```: Toggles the depth property of the renderer.
 
 See [THREE.WebGLRenderer#depth](http://threejs.org/docs/#Reference/Renderers/WebGLRenderer.depth).
 
-> **WARNING**: This recreates the whole canvas.
+> **WARNING**: Updating this value will re-create the whole canvas, which can be expensive.
 
 ### logarithmicDepthBuffer
 ``` bool ```: Toggles the logarithmicDepthBuffer property of the renderer.
 
 See [THREE.WebGLRenderer#logarithmicDepthBuffer](http://threejs.org/docs/#Reference/Renderers/WebGLRenderer.logarithmicDepthBuffer).
 
-> **WARNING**: This recreates the whole canvas.
+> **WARNING**: Updating this value will re-create the whole canvas, which can be expensive.
 
 ## Additional Attributes:
 

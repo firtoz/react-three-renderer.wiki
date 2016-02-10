@@ -57,7 +57,20 @@ If this value is not set, the scene can be rendered into the [&lt;viewport/&gt;]
 ### clearColor
 ``` one of types [THREE.Color, number, string] ```: The clear color of the renderer.
 
-See [THREE.WebGLRenderer#clearColor](http://threejs.org/docs/#Reference/Renderers/WebGLRenderer.clearColor).
+Is used as the first parameter for [THREE.WebGLRenderer#clearColor](http://threejs.org/docs/#Reference/Renderers/WebGLRenderer.setClearColor).
+
+If the [`clearAlpha`](#clearalpha) and [`alpha`](#alpha) properties are set, `clearAlpha` will be used as the second parameter.
+
+### clearAlpha
+``` number ```: Used for the transparency of the canvas.
+
+Expected range: 0 to 1, where 0 is clear and 1 is opaque.
+
+Is used as the second parameter for [THREE.WebGLRenderer#clearColor](http://threejs.org/docs/#Reference/Renderers/WebGLRenderer.setClearColor).
+
+If the [`clearColor`](#clearcolor) property is set, that will be passed as the first parameter.
+
+Requires the [`alpha`](#alpha) property to be set.
 
 ### shadowMapEnabled
 ``` bool ```: Toggles shadowMap usage.

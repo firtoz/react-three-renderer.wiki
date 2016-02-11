@@ -123,6 +123,12 @@ Example warning message:
 ### distance
 ``` number ```
 
+### shadowCameraFov
+``` number ```
+
+### shadowCameraAspect
+``` number ```
+
 ===
 
 |**[View Source](../blob/master/src/descriptors/Light/PointLightDescriptor.js)**|

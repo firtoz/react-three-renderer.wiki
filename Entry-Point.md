@@ -163,6 +163,77 @@ See [THREE.WebGLRenderer#logarithmicDepthBuffer](http://threejs.org/docs/#Refere
 
 > **WARNING**: Updating this value will re-create the whole canvas, which can be expensive.
 
+### onRendererUpdated
+``` function ```: This function gets called with the renderer as the first parameter.
+
+Example callback:
+```jsx
+function callback(renderer) {
+  if(renderer !== null) {
+    console.log(renderer instanceOf THREE.WebGLRenderer); // true
+  } else {
+    // renderer is just destroyed or will be recreated soon
+  }
+}
+```
+
+The renderer gets created when:
+
+- the react3 component is mounted
+- the canvas gets recreated ( see [onRecreateCanvas](#onRecreateCanvas) )
+  - this happens when you change some properties of react3.
+- when the component is about to be unmounted or remounted
+  - the value passed to the function will be null in this case
+
+### forceManualRender
+``` bool ```: Prevents re-rendering every frame.
+
+You can use this to save some CPU and battery life.
+
+Requires [onManualRenderTriggerCreated](#onmanualrendertriggercreated).
+
+### onManualRenderTriggerCreated
+``` function ```: 
+This function will be called back with a 'Trigger' function in the first parameter.
+
+Example callback:
+```jsx
+function callback(trigger) {
+  console.log(trigger); // this is the trigger
+
+  trigger(); // render next frame (recommended)
+
+  trigger(true); // render immediately (advanced)
+}
+```
+
+You can use this function to trigger manual renders.
+
+See also: the [manual rendering example](https://github.com/toxicFork/react-three-renderer-example/blob/master/src/examples/ManualRendering/index.js).
+
+This is what the trigger function looks like:
+
+```jsx
+function (renderThisFrame) {
+  if (renderThisFrame) {
+    // render immediately
+    this._render();
+  } else {
+    if (this._renderRequest === null) {
+      // ensure that there will be one render next frame
+      this._renderRequest = requestAnimationFrame(this._render);
+    }
+  }
+};
+```
+
+You can use this property without [forceManualRender](#forcemanualrender)
+ for example to render multiple times within one frame (maybe for VR?).
+
+Hopefully that will not be necessary; but please do let me know if
+ you find a use case for it!
+
+
 ## Additional Attributes:
 
 ### canvasStyle

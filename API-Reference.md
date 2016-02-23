@@ -66,11 +66,11 @@
     * [[shaderMaterial]]: Creates a [THREE.ShaderMaterial](http://threejs.org/docs/#Reference/Materials/ShaderMaterial)
       * [[uniforms]]: A container for [THREE.ShaderMaterial#uniforms](http://threejs.org/docs/#Reference/Materials/ShaderMaterial.uniforms).
         * [[uniform]]: A single uniform value for a shader material.
+    * [[rawShaderMaterial]]: Creates a [THREE.RawShaderMaterial](http://threejs.org/docs/#Reference/Materials/RawShaderMaterial).
     * TODO:
       * Material
       * MeshFaceMaterial
       * MultiMaterial
-      * RawShaderMaterial
       * SpriteCanvasMaterial
       * SpriteMaterial
   * [[Textures]]:

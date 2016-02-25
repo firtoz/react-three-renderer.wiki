@@ -9,14 +9,19 @@ import React3 from 'react-three-renderer';
 React3 is a regular React Component that places a canvas on the page.
 
 When React3 is mounted, an instance of [[React3Renderer]] is used to render a
- [&lt;react3&gt;](react3) internal component into the canvas.
+ [&lt;react3&gt;](react3) internal component into the canvas. The properties are copied
+ to this component.
 
 The react3 internal component repeatedly requests animation frames from the browser.
 
 Every frame it re-renders the whole scene.
 
-The attributes are passed on to the react3 internal component so that
- it can configure the renderer.
+This component can have the following children:
+- [[scene]]
+- [[viewport]]
+- [[resources|Resource-Types]]
+- [[module]] **(advanced)**
+
 
 ## Attributes
 
@@ -253,5 +258,5 @@ You are encouraged to use [refs](https://facebook.github.io/react/docs/more-abou
 
 ===
 
-|**[View Source](../blob/master/src/React3.js)**|
+|**[View Source](../blob/master/src/lib/React3.js)**|
  ---|

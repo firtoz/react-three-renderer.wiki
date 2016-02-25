@@ -65,5 +65,5 @@ This calls [THREE.Object3D#lookAt](http://threejs.org/docs/#Reference/Core/Objec
 
 ===
 
-|**[View Source](../blob/master/src/descriptors/Object/Camera/OrthographicCameraDescriptor.js)**|
+|**[View Source](../blob/master/src/lib/descriptors/Object/Camera/OrthographicCameraDescriptor.js)**|
  ---|

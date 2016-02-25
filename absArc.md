@@ -27,5 +27,5 @@ Defaults to false
 
 ===
 
-|**[View Source](../blob/master/src/descriptors/Geometry/Shapes/AbsArcDescriptor.js)**|
+|**[View Source](../blob/master/src/lib/descriptors/Geometry/Shapes/AbsArcDescriptor.js)**|
  ---|

@@ -228,5 +228,5 @@ Hopefully that will not be necessary; but please do let me know if
 
 ===
 
-|**[View Source](../blob/master/src/descriptors/React3Descriptor.js)**|
+|**[View Source](../blob/master/src/lib/descriptors/React3Descriptor.js)**|
  ---|

@@ -4,7 +4,14 @@
 
 Creates a [THREE.ExtrudeGeometry](http://threejs.org/docs/#Reference/Extras.Geometries/ExtrudeGeometry)
 
-It then wraps this with a [THREE.BufferGeometry](http://threejs.org/docs/#Reference/Extras.Geometries/BufferGeometry). This is to prevent having to remount the component every time anything changes.
+In order to create shapes to extrude, place a [&lt;shape&gt;](shape)
+ or a [&lt;shapeResource&gt;](shapeResource) within.
+
+## Implementation details:
+The geometry is wrapped within a [THREE.BufferGeometry](http://threejs.org/docs/#Reference/Extras.Geometries/BufferGeometry).
+
+This is to prevent having to remount the component every time anything changes.
+ 
 
 ## Attributes
 ### dynamic
@@ -64,5 +71,5 @@ This component can be added into [&lt;resources/&gt;](resources)! See [[Resource
 
 ===
 
-|**[View Source](../blob/master/src/descriptors/Geometry/ExtrudeGeometryDescriptor.js)**|
+|**[View Source](../blob/master/src/lib/descriptors/Geometry/ExtrudeGeometryDescriptor.js)**|
  ---|

@@ -10,5 +10,5 @@ Reference to a shape resource
 
 ===
 
-|**[View Source](../blob/master/src/descriptors/Resource/ShapeResourceDescriptor.js)**|
+|**[View Source](../blob/master/src/lib/descriptors/Resource/ShapeResourceDescriptor.js)**|
  ---|

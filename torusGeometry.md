@@ -6,10 +6,18 @@ Creates a [THREE.TorusGeometry](http://threejs.org/docs/#Reference/Extras.Geomet
 
 ## Attributes
 ### dynamic
-``` bool ```
+``` bool ```: See [THREE.Geometry#dynamic](http://threejs.org/docs/#Reference/Core/Geometry.dynamic).
+
+Set to true if attribute buffers will need to change in runtime (using "dirty" flags).
+
+Unless set to true internal typed arrays corresponding to buffers will be deleted once sent to GPU.
+
+Defaults to true.
 
 ### name
-``` string ```
+``` string ```: Name for this geometry.
+
+Default is an empty string.
 
 ### radius
 ``` number ```
@@ -27,11 +35,11 @@ Creates a [THREE.TorusGeometry](http://threejs.org/docs/#Reference/Extras.Geomet
 ``` number ```
 
 ### resourceId
-``` string ```
+``` string ```: The resource id of this object, only used if it is placed into [[resources]].
 
 This component can be added into [&lt;resources/&gt;](resources)! See [[Resource Types]] for more information.
 
 ===
 
-|**[View Source](../blob/master/src/descriptors/Geometry/TorusGeometryDescriptor.js)**|
+|**[View Source](../blob/master/src/lib/descriptors/Geometry/TorusGeometryDescriptor.js)**|
  ---|

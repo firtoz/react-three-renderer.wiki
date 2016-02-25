@@ -10,5 +10,5 @@
 
 ===
 
-|**[View Source](../blob/master/src/descriptors/ModuleDescriptor.js)**|
+|**[View Source](../blob/master/src/lib/descriptors/ModuleDescriptor.js)**|
  ---|

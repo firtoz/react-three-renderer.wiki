@@ -50,5 +50,5 @@ This component can be added into [&lt;resources/&gt;](resources)! See [[Resource
 
 ===
 
-|**[View Source](../blob/master/src/descriptors/Geometry/CylinderGeometryDescriptor.js)**|
+|**[View Source](../blob/master/src/lib/descriptors/Geometry/CylinderGeometryDescriptor.js)**|
  ---|

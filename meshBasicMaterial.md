@@ -6,7 +6,12 @@ Creates a [THREE.MeshBasicMaterial](http://threejs.org/docs/#Reference/Materials
 
 ## Attributes
 ### slot
-``` string ```
+``` string ```: This decides which property of the geometry the material should be assigned to.
+
+Defaults to `material`. Other example values:
+- customDepthMaterial
+- customDistanceMaterial
+- and so on
 
 ### transparent
 ``` bool ```
@@ -33,11 +38,11 @@ Creates a [THREE.MeshBasicMaterial](http://threejs.org/docs/#Reference/Materials
 ``` number ```
 
 ### resourceId
-``` string ```
+``` string ```: The resource id of this object, only used if it is placed into [[resources]].
 
 This component can be added into [&lt;resources/&gt;](resources)! See [[Resource Types]] for more information.
 
 ===
 
-|**[View Source](../blob/master/src/descriptors/Material/MeshBasicMaterialDescriptor.js)**|
+|**[View Source](../blob/master/src/lib/descriptors/Material/MeshBasicMaterialDescriptor.js)**|
  ---|

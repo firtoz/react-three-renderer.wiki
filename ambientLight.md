@@ -116,5 +116,5 @@ Example warning message:
 
 ===
 
-|**[View Source](../blob/master/src/descriptors/Light/AmbientLightDescriptor.js)**|
+|**[View Source](../blob/master/src/lib/descriptors/Light/AmbientLightDescriptor.js)**|
  ---|

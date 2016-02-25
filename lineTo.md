@@ -13,5 +13,5 @@ Calls [THREE.Path#lineTo](http://threejs.org/docs/#Reference/Extras.Core/Path.li
 
 ===
 
-|**[View Source](../blob/master/src/descriptors/Geometry/Shapes/LineToDescriptor.js)**|
+|**[View Source](../blob/master/src/lib/descriptors/Geometry/Shapes/LineToDescriptor.js)**|
  ---|

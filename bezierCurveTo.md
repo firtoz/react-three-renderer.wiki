@@ -28,5 +28,5 @@ cp1X, cp1Y and cp1X, cp1Y as control points and updates the offset to x and y.
 
 ===
 
-|**[View Source](../blob/master/src/descriptors/Geometry/Shapes/BezierCurveToDescriptor.js)**|
+|**[View Source](../blob/master/src/lib/descriptors/Geometry/Shapes/BezierCurveToDescriptor.js)**|
  ---|

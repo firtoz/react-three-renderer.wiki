@@ -4,18 +4,23 @@
 
 Creates a [THREE.RawShaderMaterial](http://threejs.org/docs/#Reference/Materials/RawShaderMaterial).
 
-This is very similar to [ShaderMaterial](shadermaterial), except that
+This is very similar to [[ShaderMaterial]], except that
 the vertex and fragment shader code will be exactly copied without any modifications.
 
 ## Attributes
 ### vertexShader
-``` string ``` *``` required ```*
+``` string ``` *``` required ```*: The vertex shader code.
 
 ### fragmentShader
-``` string ``` *``` required ```*
+``` string ``` *``` required ```*: The fragment shader code.
 
 ### slot
-``` string ```
+``` string ```: This decides which property of the geometry the material should be assigned to.
+
+Defaults to `material`. Other example values:
+- customDepthMaterial
+- customDistanceMaterial
+- and so on
 
 ### transparent
 ``` bool ```
@@ -39,11 +44,11 @@ the vertex and fragment shader code will be exactly copied without any modificat
 ``` number ```
 
 ### resourceId
-``` string ```
+``` string ```: The resource id of this object, only used if it is placed into [[resources]].
 
 This component can be added into [&lt;resources/&gt;](resources)! See [[Resource Types]] for more information.
 
 ===
 
-|**[View Source](../blob/master/src/descriptors/Material/RawShaderMaterialDescriptor.js)**|
+|**[View Source](../blob/master/src/lib/descriptors/Material/RawShaderMaterialDescriptor.js)**|
  ---|

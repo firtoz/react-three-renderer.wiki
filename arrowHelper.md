@@ -70,5 +70,5 @@ Must be a unit vector.
 
 ===
 
-|**[View Source](../blob/master/src/descriptors/Object/Helper/ArrowHelperDescriptor.js)**|
+|**[View Source](../blob/master/src/lib/descriptors/Object/Helper/ArrowHelperDescriptor.js)**|
  ---|

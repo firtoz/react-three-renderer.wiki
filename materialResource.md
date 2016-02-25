@@ -10,5 +10,5 @@ Reference to a material resource
 
 ===
 
-|**[View Source](../blob/master/src/descriptors/Resource/MaterialResourceDescriptor.js)**|
+|**[View Source](../blob/master/src/lib/descriptors/Resource/MaterialResourceDescriptor.js)**|
  ---|

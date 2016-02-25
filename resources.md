@@ -6,5 +6,5 @@ Resource Container
 
 ===
 
-|**[View Source](../blob/master/src/descriptors/Resource/ResourcesDescriptor.js)**|
+|**[View Source](../blob/master/src/lib/descriptors/Resource/ResourcesDescriptor.js)**|
  ---|

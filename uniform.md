@@ -20,5 +20,5 @@ Any modifications to uniforms will result in the recompilation of the shader.
 
 ===
 
-|**[View Source](../blob/master/src/descriptors/Material/UniformDescriptor.js)**|
+|**[View Source](../blob/master/src/lib/descriptors/Material/UniformDescriptor.js)**|
  ---|

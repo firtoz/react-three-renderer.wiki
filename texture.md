@@ -44,11 +44,11 @@ Default: `(0, 0)`.
 ``` function ```: Callback to be called when the texture was not loaded.
 
 ### resourceId
-``` string ```
+``` string ```: The resource id of this object, only used if it is placed into [[resources]].
 
 This component can be added into [&lt;resources/&gt;](resources)! See [[Resource Types]] for more information.
 
 ===
 
-|**[View Source](../blob/master/src/descriptors/Material/TextureDescriptor.js)**|
+|**[View Source](../blob/master/src/lib/descriptors/Material/TextureDescriptor.js)**|
  ---|

@@ -47,5 +47,5 @@ This calls [THREE.Object3D#lookAt](http://threejs.org/docs/#Reference/Core/Objec
 
 ===
 
-|**[View Source](../blob/master/src/descriptors/Object/PointsDescriptor.js)**|
+|**[View Source](../blob/master/src/lib/descriptors/Object/PointsDescriptor.js)**|
  ---|

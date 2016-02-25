@@ -141,7 +141,7 @@ class SomeClass extends React.Component{
   * [[textureResource]]: Reference to a texture resource
   * [[geometryResource]]: Reference to a geometry resource.
   * [[shapeResource]]: Reference to a shape resource
-  * [[shapeGeometryResource]]: Reference to a material created from a shape resource
+  * [[shapeGeometryResource]]: Creates a geometry using a [shape resource](shape)
 * [[Advanced]]: If you feel like having custom experiences, this one is for you
   * [[react3]]: See [React3](Entry-Point). Handles renderer and canvas configuration.
   * [[module]]: **experimental** Can inject a system that needs to perform actions every frame, e.g. input or physics.

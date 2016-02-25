@@ -6,7 +6,7 @@ Creates a [THREE.LatheGeometry](http://threejs.org/docs/#Reference/Extras.Geomet
 
 ## Attributes
 ### points
-``` array of THREE.Vector3 ``` *``` required ```*
+``` array of THREE.Vector2 ``` *``` required ```*
 
 ### dynamic
 ``` bool ```: See [THREE.Geometry#dynamic](http://threejs.org/docs/#Reference/Core/Geometry.dynamic).

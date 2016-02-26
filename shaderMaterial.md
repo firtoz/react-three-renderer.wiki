@@ -6,13 +6,18 @@ Creates a [THREE.ShaderMaterial](http://threejs.org/docs/#Reference/Materials/Sh
 
 ## Attributes
 ### vertexShader
-``` string ``` *``` required ```*
+``` string ``` *``` required ```*: The vertex shader code.
 
 ### fragmentShader
-``` string ``` *``` required ```*
+``` string ``` *``` required ```*: The fragment shader code.
 
 ### slot
-``` string ```
+``` string ```: This decides which property of the geometry the material should be assigned to.
+
+Defaults to `material`. Other example values:
+- customDepthMaterial
+- customDistanceMaterial
+- and so on
 
 ### transparent
 ``` bool ```
@@ -36,7 +41,7 @@ Creates a [THREE.ShaderMaterial](http://threejs.org/docs/#Reference/Materials/Sh
 ``` number ```
 
 ### resourceId
-``` string ```
+``` string ```: The resource id of this object, only used if it is placed into [[resources]].
 
 ## Children:
   * [[uniforms]]: A container for [THREE.ShaderMaterial#uniforms](http://threejs.org/docs/#Reference/Materials/ShaderMaterial.uniforms).
@@ -45,5 +50,5 @@ This component can be added into [&lt;resources/&gt;](resources)! See [[Resource
 
 ===
 
-|**[View Source](../blob/master/src/descriptors/Material/ShaderMaterialDescriptor.js)**|
+|**[View Source](../blob/master/src/lib/descriptors/Material/ShaderMaterialDescriptor.js)**|
  ---|

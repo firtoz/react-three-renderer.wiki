@@ -90,5 +90,5 @@ react3Renderer.render(<react3
 
 ===
 
-|**[View Source](../blob/master/src/React3Renderer.js)**|
+|**[View Source](../blob/master/src/lib/React3Renderer.js)**|
  ---|

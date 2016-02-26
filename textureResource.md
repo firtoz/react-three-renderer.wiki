@@ -10,5 +10,5 @@ Reference to a texture resource
 
 ===
 
-|**[View Source](../blob/master/src/descriptors/Resource/TextureResourceDescriptor.js)**|
+|**[View Source](../blob/master/src/lib/descriptors/Resource/TextureResourceDescriptor.js)**|
  ---|

@@ -14,5 +14,5 @@ See [[shape#children]].
 
 ===
 
-|**[View Source](../blob/master/src/descriptors/Geometry/Shapes/HoleDescriptor.js)**|
+|**[View Source](../blob/master/src/lib/descriptors/Geometry/Shapes/HoleDescriptor.js)**|
  ---|

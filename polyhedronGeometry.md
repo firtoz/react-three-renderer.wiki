@@ -38,5 +38,5 @@ This component can be added into [&lt;resources/&gt;](resources)! See [[Resource
 
 ===
 
-|**[View Source](../blob/master/src/descriptors/Geometry/PolyhedronGeometryDescriptor.js)**|
+|**[View Source](../blob/master/src/lib/descriptors/Geometry/PolyhedronGeometryDescriptor.js)**|
  ---|

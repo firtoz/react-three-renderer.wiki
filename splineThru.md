@@ -10,5 +10,5 @@ Calls [THREE.Path#splineThru](http://threejs.org/docs/#Reference/Extras.Core/Pat
 
 ===
 
-|**[View Source](../blob/master/src/descriptors/Geometry/Shapes/SplineThruDescriptor.js)**|
+|**[View Source](../blob/master/src/lib/descriptors/Geometry/Shapes/SplineThruDescriptor.js)**|
  ---|

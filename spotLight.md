@@ -134,5 +134,5 @@ Example warning message:
 
 ===
 
-|**[View Source](../blob/master/src/descriptors/Light/SpotLightDescriptor.js)**|
+|**[View Source](../blob/master/src/lib/descriptors/Light/SpotLightDescriptor.js)**|
  ---|

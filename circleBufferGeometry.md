@@ -40,5 +40,5 @@ This component can be added into [&lt;resources/&gt;](resources)! See [[Resource
 
 ===
 
-|**[View Source](../blob/master/src/descriptors/Geometry/CircleBufferGeometryDescriptor.js)**|
+|**[View Source](../blob/master/src/lib/descriptors/Geometry/CircleBufferGeometryDescriptor.js)**|
  ---|

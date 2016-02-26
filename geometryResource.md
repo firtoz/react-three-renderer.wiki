@@ -10,5 +10,5 @@ Reference to a geometry resource.
 
 ===
 
-|**[View Source](../blob/master/src/descriptors/Resource/GeometryResourceDescriptor.js)**|
+|**[View Source](../blob/master/src/lib/descriptors/Resource/GeometryResourceDescriptor.js)**|
  ---|

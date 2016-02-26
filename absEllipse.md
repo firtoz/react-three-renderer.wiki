@@ -35,5 +35,5 @@ Optional, defaults to 0
 
 ===
 
-|**[View Source](../blob/master/src/descriptors/Geometry/Shapes/AbsEllipseDescriptor.js)**|
+|**[View Source](../blob/master/src/lib/descriptors/Geometry/Shapes/AbsEllipseDescriptor.js)**|
  ---|

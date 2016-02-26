@@ -27,5 +27,5 @@ not set, then the scene will be rendered into the viewports.
 
 ===
 
-|**[View Source](../blob/master/src/descriptors/ViewportDescriptor.js)**|
+|**[View Source](../blob/master/src/lib/descriptors/ViewportDescriptor.js)**|
  ---|

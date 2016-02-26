@@ -66,11 +66,11 @@
     * [[shaderMaterial]]: Creates a [THREE.ShaderMaterial](http://threejs.org/docs/#Reference/Materials/ShaderMaterial)
       * [[uniforms]]: A container for [THREE.ShaderMaterial#uniforms](http://threejs.org/docs/#Reference/Materials/ShaderMaterial.uniforms).
         * [[uniform]]: A single uniform value for a shader material.
+    * [[rawShaderMaterial]]: Creates a [THREE.RawShaderMaterial](http://threejs.org/docs/#Reference/Materials/RawShaderMaterial).
     * TODO:
       * Material
       * MeshFaceMaterial
       * MultiMaterial
-      * RawShaderMaterial
       * SpriteCanvasMaterial
       * SpriteMaterial
   * [[Textures]]:
@@ -98,13 +98,12 @@
     * [[torusGeometry]]: Creates a [THREE.TorusGeometry](http://threejs.org/docs/#Reference/Extras.Geometries/TorusGeometry)
     * [[torusKnotGeometry]]: Creates a [THREE.TorusKnotGeometry](http://threejs.org/docs/#Reference/Extras.Geometries/TorusKnotGeometry)
     * [[extrudeGeometry]]: Creates a [THREE.ExtrudeGeometry](http://threejs.org/docs/#Reference/Extras.Geometries/ExtrudeGeometry)
+    * [[tubeGeometry]]: Creates a [THREE.TubeGeometry](http://threejs.org/docs/#Reference/Extras.Geometries/TubeGeometry)
+    * [[dodecahedronGeometry]]: Creates a [THREE.DodecahedronGeometry](http://threejs.org/docs/index.html#Reference/Extras.Geometries/DodecahedronGeometry)
+    * [[textGeometry]]: Creates a [THREE.TextGeometry](http://threejs.org/docs/#Reference/Extras.Geometries/TextGeometry)
     * TODO:
       * CubeGeometry
-      * DodecahedronGeometry
-      * PlaneGeometry
       * ShapeGeometry
-      * TextGeometry
-      * TubeGeometry
   * [[Shapes]]:
     * [[shape]]: Creates a [THREE.Shape](http://threejs.org/docs/#Reference/Extras.Core/Shape)
       * [[moveTo]]: Calls [THREE.Path#moveTo](http://threejs.org/docs/#Reference/Extras.Core/Path.moveTo) on the parent shape
@@ -126,7 +125,7 @@
     * [[textureResource]]: Reference to a texture resource
     * [[geometryResource]]: Reference to a geometry resource.
     * [[shapeResource]]: Reference to a shape resource
-    * [[shapeGeometryResource]]: Reference to a material created from a shape resource
+    * [[shapeGeometryResource]]: Creates a geometry using a [shape resource](shape)
   * [[Advanced]]: If you feel like having custom experiences, this one is for you
     * [[react3]]: See [React3](Entry-Point). Handles renderer and canvas configuration.
     * [[module]]: **experimental** Can inject a system that needs to perform actions every frame, e.g. input or physics.

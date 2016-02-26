@@ -4,12 +4,15 @@
 
 Creates a [THREE.Shape](http://threejs.org/docs/#Reference/Extras.Core/Shape)
 
+Place this within [[&lt;extrudeGeometry&gt;|extrudeGeometry]]
+    or [&lt;resources&gt;](resources).
+
 ## Attributes
 ### points
 ``` array of THREE.Vector2 ```
 
 ### resourceId
-``` string ```
+``` string ```: The resource id of this object, only used if it is placed into [[resources]].
 
 ## Children:
   * [[moveTo]]: Calls [THREE.Path#moveTo](http://threejs.org/docs/#Reference/Extras.Core/Path.moveTo) on the parent shape
@@ -25,5 +28,5 @@ This component can be added into [&lt;resources/&gt;](resources)! See [[Resource
 
 ===
 
-|**[View Source](../blob/master/src/descriptors/Geometry/Shapes/ShapeDescriptor.js)**|
+|**[View Source](../blob/master/src/lib/descriptors/Geometry/Shapes/ShapeDescriptor.js)**|
  ---|

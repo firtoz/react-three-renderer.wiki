@@ -31,10 +31,10 @@ This component can have the following children:
 Currently only '3d' is supported.
 
 ### width
-``` number ``` *``` required ```*: The height of the canvas and the default viewport.
+``` number ``` *``` required ```*: The width of the canvas and the default viewport.
 
 ### height
-``` number ``` *``` required ```*: The width of the canvas and the default viewport.
+``` number ``` *``` required ```*: The height of the canvas and the default viewport.
 
 ### gammaInput
 ``` bool ```: Controls renderer gamma input.

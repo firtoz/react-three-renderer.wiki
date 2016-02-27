@@ -18,10 +18,10 @@ Currently only '3d' is supported.
 This is currently internal usage only. This helps toggling of [antialias](#antialias).
 
 ### width
-``` number ``` *``` required ```*: The height of the canvas and the default viewport.
+``` number ``` *``` required ```*: The width of the canvas and the default viewport.
 
 ### height
-``` number ``` *``` required ```*: The width of the canvas and the default viewport.
+``` number ``` *``` required ```*: The height of the canvas and the default viewport.
 
 ### gammaInput
 ``` bool ```: Controls renderer gamma input.

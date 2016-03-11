@@ -20,6 +20,7 @@
       * [[mesh]]: Creates a [THREE.Mesh](http://threejs.org/docs/#Reference/Objects/Mesh)
       * [[line]]: Creates a [THREE.Line](http://threejs.org/docs/#Reference/Objects/Line)
       * [[points]]: Creates a [THREE.Points](http://threejs.org/docs/#Reference/Objects/Points)
+      * [[sprite]]: Creates a [THREE.Sprite](http://threejs.org/docs/#Reference/Objects/Sprite)
       * TODO:
         * Bone
         * LensFlare
@@ -28,7 +29,6 @@
         * MorphAnimMesh
         * SkinnedMesh
         * Skeleton
-        * Sprite
     * [[Lights]]:
       * [[ambientLight]]: Creates a [THREE.AmbientLight](http://threejs.org/docs/#Reference/Lights/AmbientLight)
       * [[directionalLight]]: Creates a [THREE.DirectionalLight](http://threejs.org/docs/#Reference/Lights/DirectionalLight)

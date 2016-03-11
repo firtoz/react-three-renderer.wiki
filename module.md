@@ -6,7 +6,9 @@
 
 ## Attributes
 ### descriptor
-``` subclass of ReactThreeRenderer.Module ``` *``` required ```*: A class that extends ReactThreeRenderer.Module. It must expose an `update()` function which will be called every frame.
+``` subclass of ReactThreeRenderer.Module ``` *``` required ```*: A class that extends ReactThreeRenderer.Module.
+
+It must expose an `update()` function which will be called every frame.
 
 ===
 

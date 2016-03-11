@@ -25,9 +25,6 @@ Defaults to `material`. Other example values:
 ### transparent
 ``` bool ```
 
-### alphaTest
-``` number ```
-
 ### side
 ``` one of [THREE.FrontSide, THREE.BackSide, THREE.DoubleSide] ```
 

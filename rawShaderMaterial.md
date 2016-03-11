@@ -15,7 +15,7 @@ the vertex and fragment shader code will be exactly copied without any modificat
 ``` string ``` *``` required ```*: The fragment shader code.
 
 ### slot
-``` string ```: This decides which property of the geometry the material should be assigned to.
+``` string ```: This decides which property of the mesh the material should be assigned to.
 
 Defaults to `material`. Other example values:
 - customDepthMaterial

@@ -6,7 +6,7 @@ Creates a [THREE.SpriteMaterial](http://threejs.org/docs/#Reference/Materials/Sp
 
 ## Attributes
 ### slot
-``` string ```: This decides which property of the geometry the material should be assigned to.
+``` string ```: This decides which property of the mesh the material should be assigned to.
 
 Defaults to `material`. Other example values:
 - customDepthMaterial

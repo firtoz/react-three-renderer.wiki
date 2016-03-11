@@ -38,10 +38,10 @@ Default is an empty string.
 ``` bool ```: Turn on bevel. Default is false.
 
 ### bevelThickness
-``` bool ```: How deep into text bevel goes. Default is 10.
+``` number ```: How deep into text bevel goes. Default is 10.
 
 ### bevelSize
-``` bool ```: How far from text outline is bevel. Default is 8.
+``` number ```: How far from text outline is bevel. Default is 8.
 
 ### resourceId
 ``` string ```: The resource id of this object, only used if it is placed into [[resources]].

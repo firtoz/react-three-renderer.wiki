@@ -34,6 +34,11 @@ Defaults to `material`. Other example values:
 ### visible
 ``` bool ```
 
+### uniforms
+``` any ```: The uniforms to be used for the shader.
+
+See [THREE.ShaderMaterial#uniforms](http://threejs.org/docs/#Reference/Materials/ShaderMaterial.uniforms)
+
 ### wireframe
 ``` bool ```
 

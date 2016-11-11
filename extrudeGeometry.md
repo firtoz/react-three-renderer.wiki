@@ -51,42 +51,55 @@ once sent to GPU.
 **Default**: `false`
 
 ### shapes
-``` array of THREE.Shape ```
+``` array of THREE.Shape ```: Array of shapes, or a single shape THREE.Shape
 
 **Default**: `[]`
+
+### curveSegments
+``` number ```: Default is 12 (not used in three.js at the moment)
+
+### material
+``` number ```: Index of the material in a material list
+
+### UVGenerator
+```
+shape of 
+{
+	generateTopUV: function,
+	generateSideWallUV: function
+}
+```
+A UV generator, defaults to ExtrudeGeometry's WorldUVGenerator
 
 ### settings
 ``` any ```
 
+### steps
+``` number ```
+
 ### amount
-``` any ```
+``` number ```
 
 ### bevelThickness
-``` any ```
+``` number ```
 
 ### bevelSize
-``` any ```
+``` number ```
 
 ### bevelSegments
-``` any ```
+``` number ```
+
+### extrudeMaterial
+``` number ```
 
 ### bevelEnabled
-``` any ```
-
-### curveSegments
-``` any ```
-
-### steps
-``` any ```
+``` bool ```
 
 ### extrudePath
-``` any ```
-
-### UVGenerator
-``` any ```
+``` THREE.CurvePath ```
 
 ### frames
-``` any ```
+``` THREE.TubeGeometry.FrenetFrames ```
 
 ### resourceId
 ``` string ```: The resource id of this object, only used if it is placed into [[resources]].

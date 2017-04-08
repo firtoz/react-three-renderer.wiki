@@ -43,18 +43,22 @@ once sent to GPU.
 
 ### radius
 ``` number ```
+
 **Default**: `100`
 
 ### tube
 ``` number ```
+
 **Default**: `40`
 
 ### tubularSegments
 ``` number ```
+
 **Default**: `64`
 
 ### radialSegments
 ``` number ```
+
 **Default**: `8`
 
 ### p

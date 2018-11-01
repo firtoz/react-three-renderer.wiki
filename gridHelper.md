@@ -9,7 +9,7 @@ Creates a [THREE.GridHelper](https://threejs.org/docs/#api/helpers/GridHelper)
 ### size
 ``` number ``` *``` required ```*: The size of the grid
 
-**Default**: `1`
+**Default**: `10`
 
 ### name
 ``` string ```: Name for the 3D Object.
